@@ -37,6 +37,19 @@ details{margin-top:22px;font-size:13px;border-top:1px solid #34506b;padding-top:
 a.film{display:flex;justify-content:space-between;align-items:center;background:#163852;color:#f2f7fc;padding:12px 16px;text-align:left;border:1px solid #3c5e76;text-decoration:none;font:inherit;line-height:1.6;margin:14px 0 26px;gap:8px;border-radius:12px}
 a.film:hover,a.film:focus-visible{background:#20435f;border-color:#92dccd}
 .film strong{font-weight:700}.film small{display:block;font-size:13px;color:#c2d9ed}.film span:last-child{font-size:24px;color:#88e8d2}
+#preview{scroll-margin-top:12px}
+.chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.chapters button{border-radius:8px;font-size:14px;letter-spacing:-.3px;background:#0a1f34;border:1px solid #32536d;color:#eef6ff;min-height:46px;padding:8px 3px;line-height:1.25;gap:6px}
+.chapters time{color:#89dacc;font:650 12px/1.2 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.chapters button:hover,.chapters button[aria-current=true]{background:#21455e;border-color:#80ddd1}
+.chapters button:focus-visible{outline:2px solid #ffcd78;outline-offset:2px}
+#play-note{font-size:14px;letter-spacing:-.02em;margin:12px 0 0;line-height:1.6;color:#e2ebf3;min-height:3.2em}
+#subs{background:#071727;color:#cce8f5;min-height:38px;margin:0 0 2px;font-size:clamp(12px,3.62vw,15px);line-height:1.4;padding:9px 4px;text-align:center;border-radius:0 0 9px 9px;font-weight:600}
+#subs.call{color:#ffda8c}
+video.with-captions{border-radius:9px 9px 0 0}
+@media(max-width:463px){.chapters button{flex-direction:column;gap:3px;font-size:13px;padding:6px 2px;min-height:52px}.chapters time{font-size:11px}#play-note{min-height:3.3em}}
+video::cue{background:rgba(4,12,24,.88);color:#fff;font-family:system-ui,sans-serif;font-size:clamp(11px,3.2vw,17px)}
+video:fullscreen::cue{font-size:clamp(14px,3.6vh,42px)}
 </style>
 <main>
 <article>
@@ -53,10 +66,19 @@ a.film:hover,a.film:focus-visible{background:#20435f;border-color:#92dccd}
 <progress hidden id="meter" max="779794467" value="0" aria-label="다운로드 진행률"></progress>
 <p id="state" role="status">Android 9 이상 · ARM64 · 갤럭시에서 Chrome으로 열어 주세요</p>
 <noscript>파일을 받으려면 자바스크립트를 지원하는 브라우저로 열어 주세요.</noscript>
-<details><summary>갤럭시 설치 안내와 파일 확인</summary><p style="margin:10px 0">다운로드를 누른 뒤 검증이 끝날 때까지 창을 열어 두세요. 중간에 연결이 끊기면 이어서 다운로드를 누르세요. 설치 파일은 내 파일의 다운로드 폴더에서 RisingNine-0.9.18.apk를 찾아 열면 됩니다. 이전 테스트판의 선수를 유지하려면 앱을 삭제하지 말고 업데이트하세요. Google Play 정식판은 서명이 달라 이 테스트판 위에 바로 설치되지 않을 수 있습니다. 앱을 삭제하면 기기에 저장한 선수 기록도 사라집니다.</p>com.risingnine.valleybaseball<br>779,794,467 바이트 · SHA-256<code>40065d7e55c35282a2fe49b6d0402fc283345eebcb1ac2241938dd93a43a232e</code></details>
-<h3>34초로 만나는 라이징 나인</h3>
-<video width="1280" height="720" controls playsinline preload="none" aria-label="홈런과 삼진, 주루, 신인 드래프트와 선수 성장" poster="v0915/Bat.webp" src="v0915/Preview.mp4"></video>
-<p class="media-note">실제 게임 장면에 한국어 중계와 효과음을 맞춰 편집했습니다. 기기와 버전에 따라 화면이 다를 수 있습니다.</p>
+<details><summary>갤럭시 설치 안내와 파일 확인</summary><p style="margin:10px 0">다운로드를 누른 뒤 검증이 끝날 때까지 창을 열어 두세요. 중간에 연결이 끊기면 이어서 다운로드를 누르세요. 설치 파일은 내 파일의 다운로드 폴더에서 RisingNine-0.9.18.apk를 찾아 열면 됩니다. 이전 테스트판의 선수를 유지하려면 앱을 삭제하지 말고 업데이트하세요. 실행 직후 앱이 닫히면 한 번 더 열어 보세요. Android 11 이상에서 두 그래픽 방식을 지원하고 초기 오류가 감지되면 다음 실행에 다른 방식을 시도합니다. 계속 닫히면 앱 정보의 버전, 기기 모델과 Android 버전을 게임 지원에 알려 주세요. Google Play 정식판은 서명이 달라 이 테스트판 위에 바로 설치되지 않을 수 있습니다. 앱을 삭제하면 기기에 저장한 선수 기록도 사라집니다.</p>com.risingnine.valleybaseball<br>779,794,467 바이트 · SHA-256<code>40065d7e55c35282a2fe49b6d0402fc283345eebcb1ac2241938dd93a43a232e</code></details>
+<h3 id="preview">34초로 만나는 라이징 나인</h3>
+<video width="1280" height="720" controls playsinline preload="none" aria-label="홈런과 삼진, 주루, 신인 드래프트와 선수 성장" poster="v0915/Bat.webp" src="v0915/Preview.mp4"><track kind="captions" src="v0918/Preview.ko.vtt" srclang="ko" label="한국어"></video><p id="subs" aria-label="한국어 자막" hidden></p>
+<nav aria-label="경기 영상 장면 선택" class="chapters" hidden>
+<button type="button" data-start="0" data-desc="4회 초 1사 1루, 2대2 동점. 시속 137km 슬라이더를 강공으로 노립니다." aria-current="true"><time datetime="PT0S">0:00</time>투런 홈런</button>
+<button type="button" data-start="7.7" data-desc="타자와 투수 중 하나를 고르고 주사위로 여섯 능력치와 특기를 정합니다." aria-current="false"><time datetime="PT7.7S">0:07</time>선수 선택</button>
+<button type="button" data-start="10.7" data-desc="구종과 코스를 선택한 뒤 게이지의 빨간 구간을 노려 승부구를 던집니다." aria-current="false"><time datetime="PT10.7S">0:10</time>삼진</button>
+<button type="button" data-start="15.9" data-desc="고교 시즌을 마치고 국내 지명과 미국 구단의 제안을 비교합니다." aria-current="false"><time datetime="PT15.9S">0:15</time>신인 지명</button>
+<button type="button" data-start="17.7" data-desc="외야로 뻗은 타구. 주자는 1루를 돌아 2루로 파고듭니다." aria-current="false"><time datetime="PT17.7S">0:17</time>2루 승부</button>
+<button type="button" data-start="27.033" data-desc="경기 뒤의 성장을 확인하고 FA 계약과 한국시리즈 우승에 도전합니다." aria-current="false"><time datetime="PT27.033S">0:27</time>성장과 FA</button>
+</nav>
+<p id="play-note" hidden>4회 초 1사 1루, 2대2 동점. 시속 137km 슬라이더를 강공으로 노립니다.</p>
+<p class="media-note">장면을 누르면 그 구간부터 재생됩니다. 실제 게임 화면은 기기와 버전에 따라 다를 수 있습니다.</p>
 <a class="film" href="v0918/review.html?frame=52"><span><strong>타석부터 1루까지</strong><small>조준점을 정교와 강공으로 바꿔 보고, 공과 배트가 만나는 장면을 확인하세요.</small></span><span aria-hidden="true">→</span></a>
 <h3>경기 중계 33개 미리 듣기</h3>
 <audio controls aria-label="한국어 중계 33개 미리 듣기" preload="none" style="width:100%;margin:0 0 12px" src="v0915/Commentary.mp3"></audio>
@@ -153,5 +175,56 @@ async function start(){
 if(globalThis.crypto&&crypto.subtle&&globalThis.fetch){
  get.disabled=false;get.addEventListener('click',start);
 }else state.textContent='갤럭시의 Chrome 또는 삼성 인터넷에서 이 페이지를 열어 주세요.';
+</script>
+<script>
+(()=>{
+ const film=document.querySelector('video'),music=document.querySelector('audio');
+ const nav=document.querySelector('.chapters'),buttons=Array.from(nav.querySelectorAll('button')),note=document.getElementById('play-note');
+ nav.hidden=false;note.hidden=false;
+ const cc=film.textTracks&&film.textTracks[0],sub=document.getElementById('subs');
+ if(cc){
+   let fullCC=false;
+   if(cc.mode==='disabled')cc.mode='hidden';
+   function text(){
+     const active=cc.activeCues&&cc.activeCues[0];
+     sub.hidden=cc.mode!=='hidden';
+     film.classList.toggle('with-captions',!sub.hidden);
+     sub.classList.toggle('call',!!active&&!active.text.startsWith('['));
+     sub.textContent=film.ended?'라이징 나인　·　야구선수 키우기':active?active.text:film.currentTime<.1?'한국어 자막　·　보고 싶은 장면을 고르세요.':'';
+   }
+   cc.addEventListener('cuechange',text);
+   film.textTracks.addEventListener('change',text);
+   film.addEventListener('ended',text);
+   function enter(){if(cc.mode==='hidden'){fullCC=true;cc.mode='showing'}}
+   function leave(){if(fullCC&&cc.mode==='showing')cc.mode='hidden';fullCC=false}
+   document.addEventListener('fullscreenchange',()=>document.fullscreenElement===film?enter():leave());
+   film.addEventListener('webkitbeginfullscreen',enter);
+   film.addEventListener('webkitendfullscreen',leave);
+   text()
+ }
+ let focus=-1,request=0;
+ function selectMoment(t){
+   let id=0;
+   buttons.forEach((b,i)=>{if(Number(b.dataset.start)<=t+.001)id=i});
+   if(id===focus)return;
+   focus=id;
+   buttons.forEach((b,i)=>b.setAttribute('aria-current',String(i===id)));
+   note.textContent=buttons[id].dataset.desc;
+ }
+ buttons.forEach(b=>b.addEventListener('click',()=>{
+    const at=Number(b.dataset.start),n=++request;
+    selectMoment(at);
+    film.currentTime=at;
+    const playback=film.play();
+    if(playback)playback.catch(e=>{
+       if(n===request&&e.name!=='AbortError'){
+         focus=-1;note.textContent='영상의 재생 버튼을 눌러 주세요.';
+       }
+    });
+ }));
+ for(const event of ['timeupdate','seeked','play'])film.addEventListener(event,()=>selectMoment(film.currentTime));
+ film.addEventListener('play',()=>music.pause());
+ music.addEventListener('play',()=>film.pause());
+})();
 </script>
 </html>
