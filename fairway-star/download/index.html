@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#083a35">
+  <meta name="description" content="페워웨이 스타 : 골프선수 키우기 안드로이드 설치 파일과 업데이트 안내">
+  <meta property="og:title" content="페워웨이 스타 : 골프선수 키우기">
+  <meta property="og:description" content="열일곱 서아의 첫 티샷부터 미국 투어까지. 안드로이드에서 시작하세요.">
+  <meta property="og:image" content="https://kmlist39-sys.github.io/fairway-star/download/cover.webp">
+  <title>페워웨이 스타 : 골프선수 키우기</title>
+  <style>
+    :root{color-scheme:light;--ink:#102f2d;--teal:#086556;--gold:#ffd988;--cream:#fffdf5}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 48% 0,#175a4c 0,transparent 69%),linear-gradient(130deg,#0b3c33,#052a29 65%,#092f2e);color:var(--ink);font:16px/1.5 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;letter-spacing:-.03em}
+    body::before{position:fixed;inset:0;pointer-events:none;content:"";z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 72px,#9efac403 72px 144px)}
+    header,main,footer{width:min(94%,900px);margin:auto}
+    header,footer,.brand,.link,.play,.info,.download,.facts,.fileline{display:flex;align-items:center}
+    header,footer,.fileline{justify-content:space-between}
+    header{color:#f8f7e8;padding:22px 4px 19px}
+    .brand{gap:10px;font:italic 900 18px/1.2 Arial,sans-serif;letter-spacing:.045em}
+    .brand em{color:var(--gold)}
+    .crest{width:34px;height:38px}
+    a,button{font:inherit;color:inherit;text-decoration:none;touch-action:manipulation;cursor:pointer}
+    a:hover{text-decoration:underline;text-underline-offset:4px}
+    :focus-visible{outline:3px solid #269ee7;outline-offset:4px}
+    .icon{flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+    .link{justify-content:center;gap:6px;min-height:42px;font-size:14px;font-weight:680}
+    main{background:var(--cream);overflow:hidden;border-radius:24px;box-shadow:0 20px 70px #001b1d40,0 0 0 1px #f1da93}
+    .hero{position:relative;isolation:isolate;background:#a8dfcd;aspect-ratio:2.46;overflow:hidden}
+    .cover,.hero::after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 11%;z-index:-2}
+    .hero::after{content:"";z-index:-1;background:linear-gradient(0deg,#052a2980,transparent 27%),linear-gradient(100deg,#fff6b330,transparent 55%)}
+    .logo{position:absolute;left:4%;width:43%;height:auto;top:6%;filter:drop-shadow(0 4px 4px #03303127)}
+    .play{position:absolute;left:5%;bottom:8%;gap:9px;background:#092e2ded;border:1px solid #fff9d587;box-shadow:0 4px 13px #04221e2b;color:#fffefa;border-radius:28px;font-weight:750;padding:11px 18px;font-size:14px}
+    .play:hover{background:#082f2b;text-decoration:none;border-color:#fff}
+    .play svg{width:14px;height:14px;fill:var(--gold)}
+    .info{gap:20px;justify-content:space-between;padding:30px 5% 25px}
+    .copy{flex:1}
+    .facts{color:var(--teal);font-weight:760;font-size:14px;gap:8px;flex-wrap:wrap}
+    .sep{width:3px;height:3px;background:#72938b;border-radius:50%;flex:none}
+    h1,h2,p{margin:0}
+    h1{font-size:clamp(26px,3.2vw,34px);font-weight:900;letter-spacing:-.06em;line-height:1.28;margin:9px 0}
+    .pitch{color:#465e58;font-size:15px}
+    .actions{width:34%;min-width:235px;align-self:center;text-align:center}
+    .download{justify-content:center;border:1px solid #f5b333;border-bottom:3px solid #c3811c;border-radius:14px;width:100%;min-height:63px;background:linear-gradient(#ffe398,#ffbf3b);color:#152f2c;font-weight:900;font-size:20px;letter-spacing:-.045em;box-shadow:0 5px 14px #b67a121b;gap:11px}
+    .download .icon{width:24px;height:24px;stroke-width:2.3}
+    .download:disabled{opacity:.68;cursor:progress}
+    .download:hover:not(:disabled){background:linear-gradient(#ffeaa9,#ffca53)}
+    .download:active:not(:disabled){box-shadow:none;transform:translateY(1px)}
+    .mirror{color:#256055;width:max-content;margin:6px auto -6px}
+    .mirror .icon{width:16px;height:16px}
+    .meter{margin:0 5% 22px;font-variant-numeric:tabular-nums;font-size:14px;color:var(--teal)}
+    .fileline{gap:8px;font-weight:750}
+    progress{display:block;width:100%;height:8px;border:0;border-radius:6px;overflow:hidden;background:#dbe6dd;margin-top:9px;accent-color:var(--teal)}
+    progress::-webkit-progress-bar{background:#dbe6dd}
+    progress::-webkit-progress-value{background:#138573}
+    .meter.error{color:#9b3217}
+    [hidden]{display:none!important}
+    .help{margin:0 5%;padding:22px 0 25px;border-top:1px solid #d9dfcf}
+    h2{font-size:17px;margin-bottom:11px;letter-spacing:-.04em}
+    .guide{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .guide p{display:flex;gap:10px;color:#435b54;font-size:14px;line-height:1.65}
+    .guide b{color:var(--ink)}
+    .guide i{font:700 12px/25px Arial,sans-serif;color:#106452;background:#e4efe5;border-radius:50%;width:25px;height:25px;text-align:center;flex:none}
+    details{margin-top:16px;font-size:13px;color:#41665c}
+    summary{font-weight:700;cursor:pointer;width:fit-content;padding:4px 0}
+    code{display:block;overflow-wrap:anywhere;background:#edf3e8;border-radius:6px;margin:7px 0;padding:12px;letter-spacing:0}
+    footer{color:#cce2d8;padding:11px 4px calc(18px + env(safe-area-inset-bottom));font-size:12px}
+    footer .link{font-size:13px;color:#e6f6ed}
+    @media(max-width:760px){
+      header,main,footer{width:min(93%,550px)}
+      header{padding:9px 1px 8px}
+      .brand{font-size:15px;gap:8px}
+      .crest{width:28px;height:32px}
+      .link{font-size:13px}
+      main{border-radius:18px}
+      .hero{aspect-ratio:1.71}
+      .logo{left:2%;top:8%;width:49%}
+      .play{font-size:12px;padding:9px 12px;left:5%;bottom:9%;gap:6px}
+      .play svg{width:11px;height:11px}
+      .info{align-items:stretch;flex-direction:column;gap:18px;padding:20px 5.5% 16px}
+      .actions{width:100%;min-width:0}
+      .facts{font-size:13px;gap:7px}
+      h1{font-size:clamp(19px,5.68vw,29px);margin:8px 0}
+      .pitch{font-size:14px;line-height:1.65}
+      .download{min-height:58px;font-size:19px}
+      .mirror{font-size:14px}
+      .meter{margin:0 5.5% 16px}
+      .help{margin:0 5.5%;padding:16px 0}
+      .guide{grid-template-columns:1fr;gap:12px}
+      footer{padding-top:4px;font-size:11px}
+      details{margin-top:10px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg aria-hidden="true" class="crest" viewBox="0 0 36 40">
+        <path d="M3 5 18 1l15 4v15q0 11-15 18Q3 31 3 20Z" fill="#104c43" stroke="#ffdc8b" stroke-width="2"/>
+        <path d="M7 24q13-9 22-5M9 28q10-5 17-5" stroke="#abebc5" stroke-width="1.7" fill="none"/>
+        <path d="M14 24V7l13 5-11 4v8Z" fill="#ffdb7e"/>
+      </svg>
+      <span>FAIRWAY <em>STAR</em></span>
+    </div>
+    <a class="link" href="../">고객 지원 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  </header>
+  <main>
+    <div class="hero">
+      <img class="cover" src="cover.webp" width="1920" height="1072" alt="푸른 해안 골프장에서 드라이버 스윙을 마친 한서아">
+      <img class="logo" src="logo.png" width="860" height="450" alt="">
+      <a class="play" href="https://fairway-replay-1327.kmlist.chatgpt.site/#trailer" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 1v14l13-7Z"/></svg>15초 플레이 영상</a>
+    </div>
+    <section class="info" aria-labelledby="title">
+      <div class="copy">
+        <div class="facts"><span id="version">v1.3.29</span><span class="sep"></span><span>Android 8.0 이상</span><span class="sep"></span><span id="size">64비트</span></div>
+        <h1 id="title">페워웨이 스타 : 골프선수 키우기</h1>
+        <p class="pitch">열일곱 서아와 첫 티샷을 날리고 미국 투어에 도전하세요.</p>
+      </div>
+      <div class="actions">
+        <button type="button" class="download" id="download" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>
+          <span id="label">APK 다운로드</span>
+        </button>
+        <a class="link mirror" id="mirror" href="https://fairway-star-privacy.kmlist.chatgpt.site/downloads/Fairway-Star-1.3.29.apk">다른 링크로 받기 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M7 6h11v11"/></svg></a>
+      </div>
+    </section>
+    <div id="meter" class="meter" hidden>
+      <div class="fileline"><span id="status" role="status"></span><span id="percent" aria-hidden="true"></span></div>
+      <progress id="bar" max="100" value="0" aria-label="다운로드 진행률"></progress>
+    </div>
+    <section class="help" aria-labelledby="how">
+      <h2 id="how">설치 및 업데이트</h2>
+      <div class="guide">
+        <p><i>1</i><span><b>처음 설치할 때</b><br>64비트 안드로이드 기기에서 다운로드한 APK 파일을 열고 ‘설치’를 선택하세요.</span></p>
+        <p><i>2</i><span><b>기존 기록을 유지할 때</b><br>앱을 지우지 말고 ‘업데이트’를 선택하세요. Google Play에서 설치했다면 Play 스토어에서 업데이트하세요.</span></p>
+      </div>
+      <details id="verify" hidden><summary>파일 정보 및 SHA-256 확인</summary><code id="file"></code><code id="hash"></code></details>
+    </section>
+  </main>
+  <footer><span>© 쌈만커뮤니케이션</span><a class="link" href="https://play.google.com/store/apps/details?id=studio.fairwaystar.golf">Google Play에서 보기 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M7 6h11v11"/></svg></a></footer>
+  <script>
+    'use strict'
+    const $=id=>document.getElementById(id)
+    const button=$('download'), mirror=$('mirror'), bar=$('bar'), label=$('label')
+    const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms))
+    const hashPattern=/^[a-f0-9]{64}$/i
+    let info, savedURL, working=false
+
+    function progress(message, pct, error=false){
+      $('meter').hidden=false
+      $('meter').classList.toggle('error',error)
+      $('status').textContent=message
+      $('percent').textContent=pct==null?'':pct+'%'
+      bar.hidden=pct==null
+      if(pct!=null)bar.value=pct
+    }
+    async function fetchWithDeadline(url, stop, timeout, consume){
+      const request=new AbortController()
+      const abort=()=>request.abort()
+      if(stop?.aborted)throw Error('cancel')
+      stop?.addEventListener('abort',abort,{once:true})
+      const timer=setTimeout(abort,timeout)
+      try{
+        const response=await fetch(url,{cache:'no-store',signal:request.signal,credentials:'omit',redirect:'error'})
+        if(!response.ok)throw Error('http')
+        return await consume(response)
+      }finally{
+        clearTimeout(timer)
+        stop?.removeEventListener('abort',abort)
+      }
+    }
+    async function sha(data){
+      const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',data))
+      return Array.from(digest,b=>b.toString(16).padStart(2,'0')).join('')
+    }
+    async function init(){
+      button.disabled=true
+      try{
+        const m=await fetchWithDeadline('manifest.json',null,12000,r=>r.json())
+        if(!/^\d+\.\d+\.\d+$/.test(m.version)||m.file!=='Fairway-Star-'+m.version+'.apk'||!Number.isSafeInteger(m.size)||m.size<=0||m.size>768000000||!hashPattern.test(m.sha256)||!Array.isArray(m.parts)||!m.parts.length)throw Error('manifest')
+        let offset=0
+        for(const part of m.parts){
+          if(!/^v\d+\/\d+\.bin$/.test(part.path)||!Number.isSafeInteger(part.size)||part.size<=0||!hashPattern.test(part.sha256))throw Error('part')
+          part.offset=offset
+          offset+=part.size
+        }
+        if(offset!==m.size)throw Error('size')
+        if(m.direct==='https://fairway-star-privacy.kmlist.chatgpt.site/downloads/'+m.file)mirror.href=m.direct
+        $('version').textContent='v'+m.version
+        $('size').textContent=(m.size/1e6).toFixed(1)+' MB'
+        $('file').textContent=m.file+' · '+m.size.toLocaleString('ko-KR')+' bytes'
+        $('hash').textContent=m.sha256
+        $('verify').hidden=false
+        if(!window.crypto?.subtle){
+          label.textContent='APK 직접 다운로드'
+          button.onclick=()=>mirror.click()
+          progress('이 브라우저에서는 직접 다운로드 링크를 사용하세요.',null)
+          return
+        }
+        info=m
+        $('meter').hidden=true
+        label.textContent='APK 다운로드'
+      }catch{
+        progress('파일 정보를 불러오지 못했어요. 다시 시도하거나 다른 링크를 이용하세요.',null,true)
+        label.textContent='다시 시도'
+      }finally{button.disabled=false}
+    }
+    async function assemble(m){
+      const result=new Uint8Array(m.size)
+      const received=new Array(m.parts.length).fill(0)
+      const group=new AbortController()
+      let next=0, last=-1
+      function update(i,bytes){
+        if(group.signal.aborted)return
+        received[i]=bytes
+        const pct=Math.min(99,Math.floor(100*received.reduce((a,b)=>a+b,0)/m.size))
+        if(pct!==last){progress('설치 파일을 받고 있어요',pct);last=pct}
+      }
+      async function worker(){
+        while(!group.signal.aborted&&next<m.parts.length){
+          const i=next++, part=m.parts[i]
+          const out=result.subarray(part.offset,part.offset+part.size)
+          for(let attempt=0;attempt<3;attempt++){
+            update(i,0)
+            try{
+              const url=new URL(part.path,location.href)
+              if(attempt)url.searchParams.set('retry',String(attempt))
+              await fetchWithDeadline(url,group.signal,120000,async r=>{
+                if(!r.body){
+                  const data=new Uint8Array(await r.arrayBuffer())
+                  if(data.length!==part.size)throw Error('size')
+                  out.set(data)
+                  update(i,data.length)
+                  return
+                }
+                const reader=r.body.getReader()
+                let count=0
+                while(true){
+                  const {done,value}=await reader.read()
+                  if(done)break
+                  if(count+value.length>out.length){await reader.cancel();throw Error('size')}
+                  out.set(value,count)
+                  count+=value.length
+                  update(i,count)
+                }
+                if(count!==part.size)throw Error('size')
+              })
+              if(await sha(out)!==part.sha256.toLowerCase())throw Error('checksum')
+              break
+            }catch(error){
+              if(group.signal.aborted||attempt===2)throw error
+              await wait(450*(attempt+1))
+            }
+          }
+        }
+      }
+      try{await Promise.all(Array.from({length:3},worker))}
+      catch(error){group.abort();throw error}
+      progress('전체 파일을 확인하고 있어요',99)
+      if(await sha(result)!==m.sha256.toLowerCase())throw Error('checksum')
+      return URL.createObjectURL(new Blob([result],{type:'application/vnd.android.package-archive'}))
+    }
+    function save(){
+      const link=document.createElement('a')
+      link.href=savedURL
+      link.download=info.file
+      document.body.append(link)
+      link.click()
+      link.remove()
+      label.textContent='APK 다시 저장'
+      progress('파일 확인 완료. 다운로드 폴더를 확인하세요.',100)
+    }
+    button.onclick=async()=>{
+      if(working)return
+      if(!info)return init()
+      if(savedURL)return save()
+      working=true
+      button.disabled=true
+      label.textContent='다운로드 중'
+      progress('설치 파일을 준비하고 있어요',0)
+      try{
+        savedURL=await assemble(info)
+        save()
+        setTimeout(()=>{
+          URL.revokeObjectURL(savedURL)
+          savedURL=null
+          label.textContent='APK 다운로드'
+        },180000)
+      }catch(error){
+        const reason=error.message==='checksum'?'파일이 원본과 일치하지 않아 저장을 중단했어요.':'다운로드를 완료하지 못했어요.'
+        progress(reason+' 다시 시도하거나 다른 링크를 이용하세요.',null,true)
+        label.textContent='다시 다운로드'
+      }finally{button.disabled=false;working=false}
+    }
+    init()
+  </script>
+</body>
+</html>
