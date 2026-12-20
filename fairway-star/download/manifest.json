@@ -1,179 +1,179 @@
 {
-  "version": "1.3.29",
-  "file": "Fairway-Star-1.3.29.apk",
-  "size": 199568757,
-  "sha256": "4c3135a0fde63dc45a104655b29da61d808e3698d73d71db910ec7efb271506d",
+  "version": "1.3.32",
+  "file": "Fairway-Star-1.3.32.apk",
+  "size": 199581529,
+  "sha256": "64f2a081b9ea016c071cb83daf7f3dc2d9b6005b43b62cf7a5b18f54d6a69c47",
   "parts": [
     {
-      "path": "v1329/000.bin",
+      "path": "v1332/000.bin",
       "size": 5898240,
-      "sha256": "e33b0e777228627ae322e2d61aeb9bdb18346547627900628a0a45159f79ec28"
+      "sha256": "c26a9a6f78e00f1986ae5ef906b897cec450c9bde92df429db56dddd1a3cff7c"
     },
     {
-      "path": "v1329/001.bin",
+      "path": "v1332/001.bin",
       "size": 5898240,
-      "sha256": "da2a4b37febcab92f1321768376d2417b5a23c281080fdc5dc6530960c828fdb"
+      "sha256": "f2d5d58ed64ee14579c10c902501e1f8fb85ec96130523920166702c9c40fbdf"
     },
     {
-      "path": "v1329/002.bin",
+      "path": "v1332/002.bin",
       "size": 5898240,
-      "sha256": "c21564e831924eb687590262ca5bcc1f0fc5439b8bd811297f3168115f2a78b4"
+      "sha256": "02320350c8ace7b604f7ce22cd8b596de3efedf8a786e42b1d71b1a22a1c9891"
     },
     {
-      "path": "v1329/003.bin",
+      "path": "v1332/003.bin",
       "size": 5898240,
-      "sha256": "45670d9e652c434aff0f584cb5e36e85d4f9e175ed946bfa418f56dbca3a3e59"
+      "sha256": "1eec59761150765c840e66de9282ef0bf468e2e32779b607f118166fdbac0c20"
     },
     {
-      "path": "v1329/004.bin",
+      "path": "v1332/004.bin",
       "size": 5898240,
-      "sha256": "513d126e05367faf7ab35d4c7334e1f949b5415466f8ea568a272758e93640f2"
+      "sha256": "c521bbe33f2ff1fdbfd41e89975baafd5a9948102a2f1800170f5a46a57e76df"
     },
     {
-      "path": "v1329/005.bin",
+      "path": "v1332/005.bin",
       "size": 5898240,
-      "sha256": "e07cd0362e508a4dca2740941c3cc3acee91f20447463ee2483850eb571f1a6a"
+      "sha256": "77ad63596d22698b1278b1b8dc52d2f29ba99b02b24659d52059a11b067ab4bd"
     },
     {
-      "path": "v1329/006.bin",
+      "path": "v1332/006.bin",
       "size": 5898240,
-      "sha256": "18aa16ddc4dec3bfdcf377e7830de6a5f32a2515752a787f9cd0e69848c063ef"
+      "sha256": "22bc99c466fcf8d0f635359f43fd86aec838f8b723fde99225a6f1bbc923e8e8"
     },
     {
-      "path": "v1329/007.bin",
+      "path": "v1332/007.bin",
       "size": 5898240,
-      "sha256": "7317efd067c52aa774b74d3e6daeeaa3dabac3c3555c70079434b86efa1724c6"
+      "sha256": "b29ffefaa57cdf85dfd226469d387d51fb388be54b8ad1da545016857d08a038"
     },
     {
-      "path": "v1329/008.bin",
+      "path": "v1332/008.bin",
       "size": 5898240,
-      "sha256": "2494d09db7dada81cf5d1a67a73fb6f667cb6f61763f4a34a50eb7ce68ef7431"
+      "sha256": "4d208c6a9f6d79fe0c2d8f31d4ff91027671724974e7d656abeb9050a29e8d83"
     },
     {
-      "path": "v1329/009.bin",
+      "path": "v1332/009.bin",
       "size": 5898240,
-      "sha256": "6dfbc415daf73dcec202d9f9aa0d406692cde221c4ca111ce8a9d92434c9b931"
+      "sha256": "0aa83e7fb1b28f282f4e106933b26503eda1e2fdefdc8fbe230b90d17e3e0399"
     },
     {
-      "path": "v1329/010.bin",
+      "path": "v1332/010.bin",
       "size": 5898240,
-      "sha256": "85a3ffe8c6bb2c2927851299d5f0ad5ff5524224b1513f4960432d45b51034ac"
+      "sha256": "778cfb53b56b179a3066553f19122e99bd105d7a88a5361df75085cec552db0b"
     },
     {
-      "path": "v1329/011.bin",
+      "path": "v1332/011.bin",
       "size": 5898240,
-      "sha256": "fb6878f08899b4ec6839591eb84e2331e14f2c03cea0f2a40777ee34a1396507"
+      "sha256": "75c4f373aaab310b068a9a197547dc71bc755a014f23a7261dfc22bbff38b055"
     },
     {
-      "path": "v1329/012.bin",
+      "path": "v1332/012.bin",
       "size": 5898240,
-      "sha256": "ed83d94eb0cc8f9c95d79b1bc0c780e16f3ee182c7cb7de198c503404f016cf9"
+      "sha256": "5bdb4f534ee67f0bdba8b05bd4aba0a1639eaa7bcdc7755a1c1e62a5daeb06ae"
     },
     {
-      "path": "v1329/013.bin",
+      "path": "v1332/013.bin",
       "size": 5898240,
-      "sha256": "731f75c35572da27c90342a702b0c4e33c9409b3f1038e0248882ade51ae52d9"
+      "sha256": "e70fad3e88598beb698e5c2b692b697cb87865ee70e5ab5570c49cdc68e9c33a"
     },
     {
-      "path": "v1329/014.bin",
+      "path": "v1332/014.bin",
       "size": 5898240,
-      "sha256": "1b34d3a8c62de71c7078c10f8328c0c5a0c819910b8fb7dd8bad9bede7faa0b3"
+      "sha256": "15d857fed364778d78424187b6e57295d5c6002fa3e083a357088f22f72bb073"
     },
     {
-      "path": "v1329/015.bin",
+      "path": "v1332/015.bin",
       "size": 5898240,
-      "sha256": "7bc96cda18defa3ebd12a060e39ebee8b08b0808f233e740979239932df3fca9"
+      "sha256": "1db16fe3bf9d0d8452cacd38f4365320c999b4fa9bce8e026dc330252d461dca"
     },
     {
-      "path": "v1329/016.bin",
+      "path": "v1332/016.bin",
       "size": 5898240,
-      "sha256": "d29334215b009e8338389ae73c7eedbccda066620d58fe327e38bf1ca871dcca"
+      "sha256": "3963e609f762ffef76ab7e9112b91903c8e7fbf5e867016e57bf2cc57051970d"
     },
     {
-      "path": "v1329/017.bin",
+      "path": "v1332/017.bin",
       "size": 5898240,
-      "sha256": "bda322e6b4e60afb56fa1edd964cc3a77383a232d26c193fb2d2c7b2744baf96"
+      "sha256": "0a0b71523d3e51173d766fde9c7b9f4475763efcd7bfaa30ea657a99d03d4192"
     },
     {
-      "path": "v1329/018.bin",
+      "path": "v1332/018.bin",
       "size": 5898240,
-      "sha256": "fe932dbb770477aafe936b22708b88c4df18bb74ef1a42f7bbfaaa92425420e0"
+      "sha256": "46c3b8c4fba4e234bc90bbc8388e288307cc2279a1b56dc4a9c3cd43a5a5fd0b"
     },
     {
-      "path": "v1329/019.bin",
+      "path": "v1332/019.bin",
       "size": 5898240,
-      "sha256": "35139f84018f0351bab2c429d6437f1c87bd81cd124ebf5618ae2f21321909f2"
+      "sha256": "4ba7addd18d7ff2d1d451a458c37c3b75c14285ad3f89af514f8ce6d16c99911"
     },
     {
-      "path": "v1329/020.bin",
+      "path": "v1332/020.bin",
       "size": 5898240,
-      "sha256": "8b6decc0279d41d2674353f304eb159fffc553e09bc08151a7b5b41278ac3730"
+      "sha256": "971664e6931cad4c1f2939fba475214fa80d1c6cb49ac4885ebb89e55698a8df"
     },
     {
-      "path": "v1329/021.bin",
+      "path": "v1332/021.bin",
       "size": 5898240,
-      "sha256": "7d98c90e1ee2b3a08834621bda827308cde38d91ad5fdae1bd07733ba861e7b6"
+      "sha256": "f188efa17e0bcfe68ad90237a36739f92cb460e27cddc21313cca513e5ae778a"
     },
     {
-      "path": "v1329/022.bin",
+      "path": "v1332/022.bin",
       "size": 5898240,
-      "sha256": "888f614b1fb025c7eccea3230dbb08538b626eb2411ded890510fbf3454af28f"
+      "sha256": "935bdbc3e75d490e2aa3d9154ebf4d31b9e4dd34ca7088bc411ca3db91851a50"
     },
     {
-      "path": "v1329/023.bin",
+      "path": "v1332/023.bin",
       "size": 5898240,
-      "sha256": "15dcc630bea33f1810fd1d6499f5ed93690d5607236498eca9affe7049c056e8"
+      "sha256": "8b60c477e6e45f0b50a38c3e8cd8a48b8a510c29b1ff3e3b40c302e9f5e74e73"
     },
     {
-      "path": "v1329/024.bin",
+      "path": "v1332/024.bin",
       "size": 5898240,
-      "sha256": "5d06ae677fd5deef758a13fcb3a03868b4747a0cd7639146162adcda5b3c2b35"
+      "sha256": "c2233fbc25eca4cff6089469e75764a093357ad0e6ff7f06326936a91c40fbb8"
     },
     {
-      "path": "v1329/025.bin",
+      "path": "v1332/025.bin",
       "size": 5898240,
-      "sha256": "2ff88ff0406f262f47c97b1305d817dfa1143ddf264df29a0bb839b13c06b69e"
+      "sha256": "926698e0b44c8f3f6eb1c802bc484403d554cbfc5c94a4b62efea6d3f6d149b3"
     },
     {
-      "path": "v1329/026.bin",
+      "path": "v1332/026.bin",
       "size": 5898240,
-      "sha256": "93dc9cdce44b788f5201a697c76c29b7923aa9811492e3f247e1966b1c41bbd8"
+      "sha256": "09527321571568a20a1c0682315de717c9fcd6e446d23219354c95b366461107"
     },
     {
-      "path": "v1329/027.bin",
+      "path": "v1332/027.bin",
       "size": 5898240,
-      "sha256": "c43afa2b4f0a4dd2e4f66df7a05d6d142532e66f8719a8159ca07c8f1a4f6810"
+      "sha256": "b03e91075619241f013fe48cc789d0e1504e35eb3e997791341638221114a68a"
     },
     {
-      "path": "v1329/028.bin",
+      "path": "v1332/028.bin",
       "size": 5898240,
-      "sha256": "92cb524fe1886faa550d001d7b86b5230cf6151d8dac749463bad384b7225a3d"
+      "sha256": "944d05ed6b964e8ac307c2c957f0f2274f6088900f45c29879bde08f4131dc0b"
     },
     {
-      "path": "v1329/029.bin",
+      "path": "v1332/029.bin",
       "size": 5898240,
-      "sha256": "d816142e02cb141863580e3d755e4d0bd2c3b21decc362f7bb4931e5aa303956"
+      "sha256": "acdd8e537939e9e6977973ce478d22c6c2aeb8e25757cd86ffa80ea8ab5e2930"
     },
     {
-      "path": "v1329/030.bin",
+      "path": "v1332/030.bin",
       "size": 5898240,
-      "sha256": "cd3a043a482b386f6a82756c08731b51c074801bb0903e8cee9851302eb7360c"
+      "sha256": "646905b7d9ca0accabbdcb7da67f379cf6eb86bd35e84584a75eba1724987ee2"
     },
     {
-      "path": "v1329/031.bin",
+      "path": "v1332/031.bin",
       "size": 5898240,
-      "sha256": "84abfda650a4ae96cff1cae3953d47a614f4297b7d721ca486abba37112fe623"
+      "sha256": "ce69193242f3445b611bb4a7d5d620f8c370f6032eec3df9e0ba4b9be7aa65f8"
     },
     {
-      "path": "v1329/032.bin",
+      "path": "v1332/032.bin",
       "size": 5898240,
-      "sha256": "80b0a15084dbdb21a6eb3ac472c35444329bdf2f6cdf36dd573642fcc640061e"
+      "sha256": "500178bbe4a539297badc3d8fc375aca14654414697a99ef880ef0b5edc5e175"
     },
     {
-      "path": "v1329/033.bin",
-      "size": 4926837,
-      "sha256": "8dfdb75350235062597f0939ee1b0bac12641db61e811867d199edf8aea468ad"
+      "path": "v1332/033.bin",
+      "size": 4939609,
+      "sha256": "5b05996dc44c3504235e082733fe744272fd45b2e063ba3b1fe69715f4ef1181"
     }
   ],
-  "direct": "https://fairway-star-privacy.kmlist.chatgpt.site/downloads/Fairway-Star-1.3.29.apk"
+  "direct": "https://fairway-star-privacy.kmlist.chatgpt.site/downloads/Fairway-Star-1.3.32.apk"
 }
