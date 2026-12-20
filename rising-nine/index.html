@@ -3,13 +3,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#091827">
-<meta name="description" content="라이징 나인 0.9.1 안드로이드 테스트 버전 다운로드. 고교 토너먼트, 미국 1~3부와 데뷔 인터뷰를 추가하고 일부 기기에서 선수와 펜스가 검게 보이는 문제를 개선했습니다.">
-<title>라이징 나인 0.9.1 · Android APK</title>
+<meta name="description" content="라이징 나인 안드로이드 테스트판. 중계 자막과 부상 회복 팝업, FA 계약, 경기 후 성장 기록을 만나 보세요.">
+<title>라이징 나인 0.9.9 · Android APK</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#091827;color:#fff8e9;font:16px/1.55 system-ui,"Malgun Gothic",sans-serif;word-break:keep-all}
 main{max-width:680px;margin:auto;padding:clamp(12px,4vh,54px) 14px}
 article{overflow:hidden;border-radius:18px;background:#102941;border:1px solid #38546c;box-shadow:0 18px 54px #040b1359}
-header{background:linear-gradient(86deg,#081826c9,transparent 66%),url(cover.webp) center 34%/cover;position:relative;display:flex;align-items:center;aspect-ratio:2.35;padding:6%}
+header{background:linear-gradient(86deg,#081826c9,transparent 66%),url(v099/Cover.webp) center 42%/cover;position:relative;display:flex;align-items:center;aspect-ratio:2.35;padding:6%}
 h1{position:absolute;margin:0;left:3.7%;top:0;width:33.8%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5%;padding-bottom:2.5%;color:#fff8e9;text-shadow:0 2px 6px #081826}
 h1 img{display:block;width:100%;height:auto;filter:drop-shadow(0 3px 4px #0005)}
 header span{font:900 clamp(13px,3.1vw,21px)/1.1 system-ui,"Malgun Gothic",sans-serif;letter-spacing:.03em}
@@ -23,70 +23,96 @@ progress{width:100%;height:10px;accent-color:#7de4ce;display:block;margin-top:14
 #state{text-align:center;font-size:14px;margin:10px 0 0;color:#c1d2e0}
 details{margin-top:22px;font-size:13px;border-top:1px solid #34506b;padding-top:15px;color:#c0d3db}summary{cursor:pointer}code{display:block;overflow-wrap:anywhere;user-select:all;margin:8px 0;word-break:break-all;color:#e7f3fb}
 [hidden]{display:none!important}
-.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:#79d8c9 #0a2033;gap:12px;margin:23px 0 0;padding:0 0 6px}.shots figure{margin:0;flex:0 0 91%;scroll-snap-align:start}.shots img{border-radius:9px;width:100%;height:auto;display:block}.shots figcaption{font-size:14px;color:#cae4e7;margin-top:6px}</style>
+.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:#79d8c9 #0a2033;gap:12px;margin:23px 0 0;padding:0 0 6px}.shots figure{margin:0;flex:0 0 91%;scroll-snap-align:start}.shots img{border-radius:9px;width:100%;height:auto;display:block}.shots figcaption{font-size:14px;color:#cae4e7;margin-top:6px}video{display:block;width:100%;height:auto;border-radius:9px}h3{font-size:17px;letter-spacing:-.02em;margin:26px 0 10px}.shots{margin-top:10px}figcaption{word-break:keep-all}#get{margin-top:17px}#save{background:#79d8c9}</style>
 <main>
 <article>
 <header><h1><img width="520" height="520" src="title.webp" alt="Rising Nine"><span>라이징 나인</span></h1></header>
 <section>
-<div class="meta">ANDROID &nbsp; / &nbsp; 테스트 버전 0.9.1</div>
-<h2>고교 드래프트에서 미국 1부까지</h2>
-<p>고교 정규리그와 8강 토너먼트를 거쳐 한국 10개 구단과 미국 1·2·3부에 도전하세요. 타자는 공을 보고 직접 스윙하고, 투수는 게이지 오른쪽의 빨간 구간을 노리세요. 번트와 직접 던지는 고의 4구, 1·4·8배속 중계도 지원합니다.</p>
-<button id="get" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span id="caption">APK 다운로드 · 315 MB</span></button>
-<a id="save" hidden download="RisingNine-0.9.1.apk">APK 파일 다시 저장</a>
-<progress hidden id="meter" max="315426377" value="0" aria-label="다운로드 진행률"></progress>
-<p id="state" role="status">Android 9 이상 · ARM64 · 설치 파일 1개</p>
+<div class="meta">ANDROID &nbsp; / &nbsp; 테스트 버전 0.9.9</div>
+<h2>마지막 타석부터 첫 FA 계약까지</h2>
+<p>한강고에서 시작해 국내 리그와 미국 3개 리그에 도전하세요. 타자가 타석에 들어서거나 투수가 마운드에 서면 직접 승부합니다.</p>
+<button id="get" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span id="caption">APK 다운로드 · 765 MB</span></button>
+<a id="save" hidden download="RisingNine-0.9.9.apk">APK 파일 저장</a>
+<progress hidden id="meter" max="764620597" value="0" aria-label="다운로드 진행률"></progress>
+<p id="state" role="status">Android 9 이상 · ARM64 · 갤럭시에서 Chrome으로 열어 주세요</p>
 <noscript>파일을 받으려면 자바스크립트를 지원하는 브라우저로 열어 주세요.</noscript>
-<div class="shots" aria-label="언리얼 엔진 경기 화면" tabindex="0"><figure><img loading="lazy" src="v091/Hitter.webp" width="1152" height="648" alt="타석에서 코스와 타구 방향 선택"><figcaption>타석에서 코스와 타구 방향 선택</figcaption></figure><figure><img loading="lazy" src="v091/Meter.webp" width="1152" height="648" alt="오른쪽 빨간 구간에 맞추는 투구 게이지"><figcaption>오른쪽 빨간 구간에 맞추는 투구 게이지</figcaption></figure><figure><img loading="lazy" src="v091/SchoolCup.webp" width="1152" height="648" alt="정규리그 순위에 따른 고교 8강 대진표"><figcaption>정규리그 순위에 따른 고교 8강 대진표</figcaption></figure><figure><img loading="lazy" src="v091/TrailOffer.webp" width="1152" height="648" alt="국내 지명 순위와 미국 구단의 계약 제안"><figcaption>국내 지명 순위와 미국 구단의 계약 제안</figcaption></figure><figure><img loading="lazy" src="v091/Debut.webp" width="1152" height="648" alt="프로 데뷔전 인터뷰"><figcaption>프로 데뷔전 인터뷰</figcaption></figure></div><details><summary>설치 안내 및 파일 확인</summary>
-<p style="margin:10px 0">다운로드가 끝나면 파일 앱에서 RisingNine-0.9.1.apk를 열어 설치하세요. 이전 버전이 있다면 기존 앱을 유지한 채 업데이트하세요. 0.9.1에서 일부 기기의 선수와 펜스가 검게 보이는 문제를 수정했습니다.</p>
-패키지 · com.risingnine.valleybaseball<br>315,426,377 바이트 · SHA-256
-<code>198d0c622c5b0f51bf71c0ca9eaf54ca416d4ecf17829b3db570620cd6eee069</code>
-</details>
-</section>
-</article>
-</main>
+<details><summary>갤럭시 설치 안내와 파일 확인</summary><p style="margin:10px 0">다운로드를 누른 뒤 검증이 끝날 때까지 창을 열어 두세요. 중간에 연결이 끊기면 이어서 다운로드를 누르세요. 설치 파일은 내 파일의 다운로드 폴더에서 RisingNine-0.9.9.apk를 찾아 열면 됩니다. 기존 선수를 유지하려면 앱을 삭제하지 말고 업데이트하세요.</p>com.risingnine.valleybaseball<br>764,620,597 바이트 · SHA-256<code>63ea351ff51a5e4522bef9ed3ada08c6c806097df11ad9cd9276d2072eb69b99</code></details>
+<h3>헛스윙부터 홈런까지 바뀐 중계 화면</h3><video width="1440" height="810" preload="none" playsinline controls muted poster="v099/Miss.webp" src="v099/Calls.mp4"></video><h3>선수 생활</h3><div class="shots" aria-label="선수 생활과 경기 화면" tabindex="0"><figure><img loading="lazy" src="v099/Wellness.webp" width="1152" height="648" alt="부상 시 키트 사용과 휴식 선택"><figcaption>부상 시 키트 사용과 휴식 선택</figcaption></figure><figure><img loading="lazy" src="v099/Offer.webp" width="1152" height="648" alt="FA 계약 기간과 보장 총액 비교"><figcaption>FA 계약 기간과 보장 총액 비교</figcaption></figure><figure><img loading="lazy" src="v099/Report.webp" width="1152" height="648" alt="경기 전후 여섯 능력치와 감독 신뢰도"><figcaption>경기 전후 여섯 능력치와 감독 신뢰도</figcaption></figure><figure><img loading="lazy" src="v099/Strikeout.webp" width="1152" height="648" alt="헛스윙 삼진과 제구 정확도"><figcaption>헛스윙 삼진과 제구 정확도</figcaption></figure><figure><img loading="lazy" src="v099/Homer.webp" width="1152" height="648" alt="홈런 비거리와 타점"><figcaption>홈런 비거리와 타점</figcaption></figure></div>
+</section></article></main>
 <script>
 'use strict';
-const manifest=[[5898240,"8d1add469e44f23affa65b8edec450610d203a59fdc501da355b4e7615ae17bb"],[5898240,"d0002321adf04a5127612eae27d23332c0df62558697f88a143d061ef7356099"],[5898240,"d3dc3fa59ed989806723999545646311c50ab5eb3a7a7b800c7d274d4e67c310"],[5898240,"2d63d213693733814671627571d84e0b58a072666db73fa7f10051d104f48b2e"],[5898240,"ca18a718d6f9996e351ffe689a7c528a72c4527d3038192eeaf759d0173553f4"],[5898240,"8a6d8538b5a3d35b7f136bc7cdf4fa7a34740eddbf4f4bbf58d57edbafe510fd"],[5898240,"0eefe9e624fb08510922ba62174dc987ad1ed1edf61d2df16ad27c698af3b77a"],[5898240,"f9808dc32ae1c5c94c2ee5a771242a3ba3174b3a36f6d82642f92482f8203f7e"],[5898240,"125f4090e603a728d0d26de65572fb0f5c826d5383413915412db3a2a49e3a21"],[5898240,"14c54b1cd8c3dc23bd0bf8ca170cc6383621512b4d12833042b99fa0db650294"],[5898240,"08f13e00b084e4b08a8acf6fb8a5259610767e42934b99b09d99ec53f222395f"],[5898240,"cbc4f80c1563b8e8186e92e7866580d89978885b71d009b8887978e134beccde"],[19408,"499237bfdc3a7b472c04f26c3879425176e16397b891149efa307dbc528ea63d"],[3056,"09acac01d8c07b76021cb9a8c878c38af33f87707c5e32cbd0c043d19d8635af"],[5898240,"09a470b3d256f5763faf897b9f2101c3601547e356c1088016dce2a6b96d99ec"],[5898240,"22df1d45eaff72c5f43c8d1a99c0bba00453526ba78358f6804fea393b1122d5"],[5898240,"01cf44f382c0c9f40228ad19a4d0136be37e9274254e4eb2af5d9ac1d04078fd"],[5898231,"e8a1a21e35e330be7ff94350e9bfb00455fd17c3cdfcacd47f74491b552019c1"],[158926,"5f2e6422e6aa5ef9b5b5b478d40c5c5bb93bc7798897eeececb8e6572d5d95cc"],[5898240,"61fd4d371dca7558cf8f0e50a8213527d3c86cd3bd4d1a75b241e5e5977e13d8"],[5898240,"c849ad17b9f25f347828840ca2698c293e4591594aeda6a884728a428a92a49e"],[5898240,"c0d64cca5753f7b13916205351134ec704719090939cd01429b53d50c9016359"],[5898240,"809a9f2786f6a0fd8613151c1f88f95ec032837726dfd91646e89cc841cb74ec"],[5898240,"81ed510f970f2bf97eaa93c128047080894b6812937b9e42a66be0579b3b928c"],[423622,"2d65d37d6bf15ff60d631132ec5e66c7856d4c8ea2e45a75f3e8b898434f2d6a"],[5898240,"2dd8f099446e5a289c747d4ecd024c1272dd5bec2e13fbcfcf6dbe80b34af9c7"],[5898240,"11230fa60342b11cfd56ffd19a2eefef6b121ac03bb0819e5452aa47e971dbc6"],[5898240,"5d20305fa2062edb8d92bc87d09113357cc686cbb6fa8f431219f817c50105c8"],[5898240,"f20049349e74aa3f177ee2ea5a8f115a3127396bcb4c8d35d2189557ffa2823c"],[5567221,"d044d95338320f5f15b8438bc6fe2d1e1a8053cf6be039aca2f0b77c09e333ad"],[5898240,"0985492c05be914fa48575d3a194e9c609a74fc72315274734c9e72219a4ee24"],[5898240,"606497b2ee66c6e3c0c31666a2a85200e879e05e41e97826ce8a35ab15d7ca79"],[5898240,"01e07ffd5a5af307b28f62dff3802ac1e2428546c900512cbc39e334af569256"],[5898240,"b48ccf2509d719d14700715c2f599ec5a2b095eb2abee0031cfe72ea10c8400e"],[5898240,"aadce525e3ebc663319dc8218304a456a7344717efd178b0f23a12f7dcc988e1"],[5898240,"e76bb357bf5af33088062a8cdfc70c7466a952c23ec1b1018e2092b67011430a"],[9115,"41c000db76f220b5e7d9ffdee87fdfad8edf9d6b2d0fe4ba8c33b782b86b66b9"],[5898240,"bd0f8b0ec955215277d45ef8045fde1a8a6d22c7ca5b98f8d1b3858b67d78c9b"],[5898240,"a7bc5a9e8163a5634a637c82e14c8a103762a0c76f59795a438491aaff3772a2"],[1046,"e0448309cbb6b04a6a04086ab187bc36168b9d2570b20db140db4091bcb623f7"],[5898240,"7a28c586d768949379768568ff56b7f038916cae03335378450480cf3cce76b0"],[5898240,"29395d03e791e2667b4e64c3421553d76701d3e151aad37b7750115effcc467a"],[2785936,"ccceeadb6afaa4032603434923d7c46f00c2ea89f3242cd4798b10ba7b230709"],[73278,"6a73580c073fd74f9ce215a1e7be86d1c88e0321da226b0862bacff9316ddf49"],[5898240,"216a69e791e19397c1d2dd7dc8899e6508014922bee69fcd239ac927453fd550"],[5898240,"6c2b7d4dcf9c6bd7748ae95ace4662a341f02c5db6ed999284f2c2980105a1c7"],[950848,"52c8f2e31a9ac428bb3729bb28df1b3ff993c71cab3cbf1d77f1255e198cf71f"],[55936,"e46d0eae40b3011ccef48a10ac640181ad81c41e97765304b0f9c08efda4a920"],[5898240,"73a7d0d02695ed661ccda9f06c040a34b3cfb34241d8cabc73c21c8407e45cb4"],[5898240,"3bb5f183820f6df147acaff7ae7cff3454edc96f616105116a406de42390ffaa"],[5898240,"5e5c08efaf4eeb96599fc5016dda092b129417e9ebbe38b39fc1c9cfbaa84650"],[5898240,"aa02039eefb7ef0203a9d5cef20a1245f068feb982fc89685ba3122d6d4d3b15"],[5898240,"d4e5d9d20ffa848a38b068b540b3ac9472c3ed21d892ddb95c21df5b201e3cd9"],[5898240,"287e6c6834ca51405c6e591227b341680ff619b6af45961e80ebc23697c39ae7"],[5898240,"131802224c33b358470c8e3747cb8a8679524cd999e4eb6442fac62253f65ef6"],[5898240,"1742515f3170efe7f490924cefa3ab084855af98bdc084bb8235410a98a88023"],[5898240,"7dfc08cca920ee9f4917eb8f7f35a4c4c654c91c67b86710ccb3cd10f4a708c8"],[5898240,"c6eff214070fef14756e5938dcd464742f11f04cc91bb4cdcb272770e379f1eb"],[5898240,"5edfa73a9245ecc331195baedef8ff9d17ea9e0f08eae7568e1a17ac764524d1"],[5898240,"ec9272d04fc6702fff4f5580929b1024adb3b707503e2bb649009e01d10a84c2"],[5898240,"624cc00e118aa524ef14485e20408d5d53d754f66ded78038f13c4aad4a270a0"],[5898240,"0c1dad66e5162e32bc5d77314af867c7ebe2f6be746b26c58e7a8470f701a6c6"],[4567754,"8fee6bc033aaccd81bcbb74f33c5f23170c60430ef999afd0ff9f5bed0270869"]];
+const version='0.9.9',source='https://raw.githubusercontent.com/kmlist39-sys/kmlist39-sys.github.io/3a4eb7b6e0cc787a46f8ffa5d4dd9263027bfa3a/rising-nine/apk/0.9.9/';
+const manifest=[[5898240,"4ad8d74a738120dbd0d7f7af89982b443d4a719b76d0b7456974532e32e1aafc"],[5898240,"41b36cfe3c6eb27b752fbab0460934a11768ac9a44f4e81f25543c65083d2bea"],[5898240,"6a3fce0452704d48fcfe8470840d00b49542807e463c6ac84b3065ac6ae49010"],[5898240,"036d312eb89db0754b14ae956b60b22e4d90caef1b5036194a199672ec8258fd"],[5898240,"f21529940979b6f58ed21abf218c1b44b41f901114cab28dfd103f6cb1b34e3d"],[5898240,"affb47fbed879f928bbb6af3e0d39fde9454071be626338130277446a6029ec9"],[5898240,"1caf1e07010f6ece350201a15f31d4ef32107aa7bdd2757d664be6410822fdd0"],[5898240,"5a7c38ab4e930c789085598b68cf137708aea46a850bdb03aef3fb5039042a4e"],[5898240,"59e36031bb6058970fb7a55ef03a14183fc4a20f3073c9c7d1d81458879df73b"],[5898240,"7317adb029ea9af5cb7d1502db3d4981a887a60e0caff4ba817fd41d21e6a0b0"],[5898240,"52b0d502619ea047614af6d3a7541a3bd18f22f48f47916eb777f06a0d2c8bcb"],[5898240,"d26cb5a38c681c9dd12a91efbc28aaa50fae13edf5c7c19ba8aa88bdb52328dc"],[5898240,"511cd783caa209795f11a083d214d65978b0e9fc2e31b6d39e9e4050f6a220e2"],[5898240,"bde53759ddd0cdb61b4461c98de77eacad16e794d55fa10b659b213b60fd5ebf"],[5898240,"52f7a7a00a1c30fa04d1db1dc6d41a10629aa45bff8084b98c7efcea4ba9758f"],[5898240,"1a34fa72cf4f3355099626b84a222343a8a55207132c494541e034472c9231ef"],[5898240,"436e7adf40c72bd38407a32f8626a9132f6bea5e0f5b8ca193042ec12f0ef8b2"],[5898240,"5ce6448b88fa8948edf2088461ba01dd5e0221ac152d6349bdec89f539898297"],[5898240,"9a58edde4356c36579e152bba5f7e34288ec3e9361e0bb87a740aab55097446c"],[5898240,"8076cd8e1dd44ddde40dab17b8aa110de7198b399197870ac1e5c5cd9d1d0d71"],[5898240,"f87d706123dd8b2194252cc5f3d80ea8a6658395a82c88296718acc8ec371694"],[5898240,"2d395321e83a41ad7be68aaa8943cc4f8d049dc488e2f58e74bb0d829f6040c9"],[5898240,"4d95eac91e7ec6df59564ff4fbc0f3a1e9824b5f406ceab37285107e31c30fbe"],[5898240,"d2c195445ab16b6035e64508337f396b99955aead904d2999669eb453c28dc0c"],[5898240,"24b24b8964a63c758f75a24b224614b8f22ac2f530a613ad5d3ea35c77f76140"],[5898240,"2dede0b723f2ae09e09ae9f9988d7f2b93f9b50ab95101d3897f01ad19956e07"],[5898240,"5a51a03645e1fa14a6f221f332a90850f647697a820733ac3ffdd1b9431aae95"],[5898240,"eb4399aec21c76570875600506a3253f038f7f12cca80039633b4542bf3ee662"],[5898240,"759dd4282bd1c23062810d4c6f3d763aeb72061e304acba35cbcecde56abd988"],[5898240,"b2bb8b3efa1019773fe29575db6c26ba3c6f72e4d3427f47b70e6447d0c6f283"],[5898240,"6f53e16ff540701e652dd879a06c1159eac3f3e1e05900e79ce3a81b9a142f06"],[5898240,"b0dd7a7bf724bec14c982daba8b012dc428aba4bb5ddb9261a7527df4e6d4d37"],[5898240,"d53ab87d79dff5dd610be78b81163fd045ad3e5a61539c1395ff9b243b2c84bd"],[5898240,"1128e0ff6fda6de9eda299abb0cacb7e547e42ea70d68233f93217b048125b18"],[5898240,"f4ae1150e7699c6817f7fe9ec031ed237f0e2b7a3158768e984574f6d972fa85"],[5898240,"e2836b4b86b2b346d528b9a7591a2b8c44bf574c1f8093617df5e19c766866eb"],[5898240,"f6918e49aeaf24b4efd679aed7eaf7c134d0625ed354b1c025d1131f6e2d6587"],[5898240,"89defded60d8f20c468467fa2242097429e6f8c4cc053502b2d0f1993233c50b"],[5898240,"588ed0e33425b7c1e2cf2d940625c7abc00825195035de9e511596efb1903439"],[5898240,"3bbdb7310afe4221764f7af249c0595ae6bd80fff7a47580b28834358cc6e22e"],[5898240,"c897501e48994f61fe09d71aca7cf6ecb595b9d4c57cea2c9897ed4816d53f21"],[5898240,"8ebf3cb2f9cfe3d6b115cc5617d7a168818fbe233c835ab620d37d4a471ff09e"],[5898240,"00f2f7618303d0c8b01362317963930587804c34fcaae57c70ddbf0f660dce58"],[5898240,"a5ad81efd15818dfeb06b3a5dc632391c461524e5c0d8c44ffbc46f14076885b"],[5898240,"65111a47e81a5402b32e03288810455d76c38572995260ce07dbc1b9a7de1c63"],[5898240,"9798f850266df9f0411b01fa9eb3689e376a68cd0de8a888dd484e31540fdfac"],[5898240,"5bfde776adf177d7a9fcf1f814fda958158eaa8ed75c07ee72e6c45a816ed033"],[5898240,"54855f1595992fe5f3ce6e6981b484a8833e9e08c64940ea0591859684b5afb7"],[5898240,"428243fa6712a7e63a00fa6a75816da68a0aa43af59742abf0cb5adc6fada43e"],[5898240,"2a948265736960846dd7ac46c1cffee359631ef6c5bce4552b196a13704848d4"],[5898240,"f114fc28972c27f1f0a4f236733836a5a30b45ae4543e78e1e1c78eb955e9ef1"],[5898240,"019ced3b014892cbc86aa6921b2b4fed6778645a8567080dbf8954c39ac4172a"],[5898240,"cc25270a6ada057256e3186e80f9c6fe8b8c272ec29e8a45f98da7413e8926e6"],[5898240,"38ccccbf5c07ec3f8ef550b6006e40c197d59862164f451e76860dc75716f2ae"],[5898240,"d81908b0eaa49c9dc0f12e69984bb9f743f8fee0ff11310f6707a864de0fd98d"],[5898240,"24cc760116360103c809cc874f9c4e394489cf0645339c465896de2515dfae42"],[5898240,"219cb9ef6117f31766ac5bc860e44c79d58ffa14c2c71dbc0ed847ffba798223"],[5898240,"1c5d5ddd0dd8de9b12e402b920f44872525110b14984534ecd2d690cf38e33d0"],[5898240,"7e2ffdb09de7be58ea5642b85af1b4661bf0a00e94f39cc400338e8c7e2a2a06"],[5898240,"b25c1d9d25cc216ad9e602c3356a7201ad4b88dde92c0cf6093dab0a7686f36b"],[5898240,"1902712f211019a19ec740662f4f85548818e4cf30933f2c9f634516451fe8bb"],[5898240,"adb76e1a21aea5a1e60c47e9ad4ff6cea9349bb1ad55d53877cd21a5559c19ce"],[5898240,"a8e375a6e8c8a62680c87fe71114961bf236ecb0e9b7b4d6c632fb60cbd336ca"],[5898240,"24f1c905cf177a3b9f16729a43c4e16ceb3a84f3022f6d069f555e2918dddc3b"],[5898240,"fd7e6fe2333ab4eb510329bc8f85033b44ae24fef8534a3757163b9ab4c851eb"],[5898240,"9416a08c16c7a65701b17b672ed55d0b405eb29f41240f41c87ff8096522febd"],[5898240,"1a277fb260f714d1408d0fa81f7663ecc1b184b6382a38ba681d7faef384a899"],[5898240,"f6c0ad98ab18814c8130bc74f7d013f9ba40788b7f1c17299c336de18a3a7c49"],[5898240,"49b5ad9ab0de526011b72ea5f02fcf01212d231a3cac7b9103076afa80bb1491"],[5898240,"664e4cbe1b30e14a2a78a5c5a05164fb0575527d3f8da12ecce102d0a8e96dff"],[5898240,"515a42c4c14ca553341215c2c3e62f8e0d41ad7f10de2903f5339c068b5106b0"],[5898240,"9553bd375e1ece8e783ae195b4c0eaa418cc185d370378295571901e8f8f9c08"],[5898240,"785c49eeee7a3bbacf59a58923e8a28cc92b8af6844da6bfd4359ff71acc6f46"],[5898240,"32ac4c9d37996ac15228b409bc5e07e80a1f5bc67278b11c54f6ebaf0e33cb2f"],[5898240,"f472e841be7fd02f1ea8c7e564468f11f01d4210757240c5d16b36e3d3b4a539"],[5898240,"082a6816ed4732dae985b6016b6c1756349da7f1542eac8a5ee98d23a6a8528b"],[5898240,"675416b826f35bc0cf8a321fe2cac0fd948df93a632e8c0c136135cb18416be7"],[5898240,"ee7e54ef49aee980fc910475a72e66b3accc33934ff57e98f9e6b18c07d525d3"],[5898240,"a397e1d686ba510c04813371ee553c5af3dc9b76bba6cca965c7bb575867143f"],[5898240,"407d268dc3de9c3af90b7d548ebf96992dd36dcade1da156b4ee29df5839c6d4"],[5898240,"dd1d5dd34b24fbdd0a5b7de615e483fcaf0aa39b5c8274c692bed16d5e07063b"],[5898240,"fdb6765f6ae5ad5ce19db6e3babddf5918cd1b4c18b68e1c349a46e45cb51f7f"],[5898240,"5baa23ebb3fcc25ed57a4f2919e2366443cd8f43d931d77717b483dcf4c24ba3"],[5898240,"ba0efb112d5e7525b0de1d2cbf5f65915b587726da6d9c386e21e810d77d8c02"],[5898240,"6eaf80c1b4c0580495ca11e78f587be9d8ab6ad7692d64646b1998c03d08cafc"],[5898240,"9ce04704547a09485fb480fe01a7abafeb463ae98cde590189c9f095f1334c95"],[5898240,"8a7aa81e65b40b69611add2391960434de2e7d1f131cbd088df96cd63e5e1933"],[5898240,"1bcb90677f00783a9ea90d5fc8da8cdf668162d606a85b55b04f5a0746132e02"],[5898240,"1879ef3af8b226dd9c5577f3583866c9c8f73422a82ae8f27086da6ee814adfc"],[5898240,"678ae6e29106cfa1e731aeeb050307819583e54c512d831b9ec629c8e68b10a8"],[5898240,"b2eb8d73bc03a4c9b5e5ac40290e8607487404a7828d9af3da98178535f02994"],[5898240,"08c0e0becf4d287dfd0d7f10fe8371a9cb671be0e1f16b4e18b036c8e7b9fe1c"],[5898240,"3943a7ae0b3141ffe5bcf8c794aef4244add4ef533e60aab4d61a6b19c2080d9"],[5898240,"2447cd6abf1fffbe213caaba13b8ecd93b16d2c1f1d9d29f6f99130113eaed1b"],[5898240,"570d3eda1ec4fae0335ebded8356d8973ee8525d3630b47460048f069bdc19c5"],[5898240,"052fd7f25dab0fa085baa9274764c520b6184def9b9fc1ef2c4422aba7f42b49"],[5898240,"30e119fc91f16c2fac134d0c732d33ff0932b0ada71dda913e7189eb3e134c53"],[5898240,"1e1328df79b01e38dc37c1aaf07b1e94fff301d203426fd91647716fae5af131"],[5898240,"438e91328b155cfc08db920726f586fef9e759e436f5bd8cdaca3da1b76ac96b"],[5898240,"5df18c9c90113ae72f190d4a6b077388ba9f3e6ff4cd200186b4c8618b19d975"],[5898240,"229726fd20f51dbe87bb025dfb3c97f05fe8340a87b6c9cc012084a711f29aea"],[5898240,"9407eaf4d396d00e0c72cc5e590f8063f1d2f573accd38fa2c02b28c309518a3"],[5898240,"b2555504a070585d751685353a2a6a07669c40410aecc089090afd6c4e7c8632"],[5898240,"990167f3aecda76343b5f22b8d7d064fd62de54e3aaa1b083d87fb57d5a26695"],[5898240,"932de7690b0d2c7b3ba7ea46898c74ce4009aa2f97592505df28b14c7b9fe67e"],[5898240,"869ebd1e1e1887d6a68f77678cf1b693331e607365f0c79eb72602eb3fb5c911"],[5898240,"3c3907b762963997d3b4197da90da4b2f6862e53f000b712f661c0832f2e6c9d"],[5898240,"d3aa42b3e02108e304003f42f6787134ae5b32dc013e5297d8fab591bd938059"],[5898240,"ea0c834a55dc15c28aee43739e7df1d208eaa19eac7b27dd2253abb6a4446794"],[5898240,"66c3f876e8d8f7117a4b13def237e020a51b7597f1bb0008d9ddc8f0dc03a248"],[5898240,"2c2d37e35a78111082230eb90d59a1fc1ff994aedf4b65b55a8095f19c39267f"],[5898240,"d0ada40f3bb966d3f99b97a802916895eb167f3f7a624352890131b23f27cb1e"],[5898240,"3d5dad0ce224bc264243fe86e4c9f14dcf08822db6a8236c79bd56143b34c248"],[5898240,"bd994bfc1eb080849ee6aa0bb889aa163c406cfdb9a228fbf1a3865eca54c22c"],[5898240,"70ffbf2dda0bef2470ba4d1b892ee0e546b3add4091b5274d4541534b9d62082"],[5898240,"e5d9b448fb651331416f42eafb54a5ad7f6ca7f6856d622622badef3cb040c32"],[5898240,"c827ce865ff0d260ae8f097382e81f812bd6b1cf489a53ca61127d0a445a910f"],[5898240,"2ca18fb5e58d1b378af22e9ed24cbbce6f473d78d79319e1793e77af00eceadc"],[5898240,"0f110798fb8f9edd6881cf5914cddc8a693787e73c85ad0bc972d493f67eacde"],[5898240,"2c2c5f731bab57acccf9c666e69cf0681f05db6c9debbe3dc21822d10a450638"],[5898240,"52e89d0413dc967c0d9b54f1b5ea9e7e8a77d3c4d33ad1413a0e02756ed7144c"],[5898240,"0a39b52f087ad67f834d4785c69fa6b45c5a206df2e26c20ad20f1c682ca99cb"],[5898240,"e4fe9f3057c6553d6942b4ffffc1d16fa4d28a557396f30b419a0138fa2b8f58"],[5898240,"ede1592e71d970fc99b3294779f7b123f2edc6eacc91b62d6f0effafe726ec47"],[5898240,"83ccc8a4e469720ea6b76f6a71a181bf12071ca5ad3b5e0ce5cf5bc533243ee2"],[5898240,"b2122438186e9d7b587c0de158a49825c57df3fe37ee1e26a3a04d123a7e2250"],[5898240,"42e23f3b978e12582f888e0dd25fbf5639eaa88820344fca1cc5d8a683e3ceda"],[5898240,"2a5d9fd940e772996354a69dcb54362bdb01208fac274fe75c63f0a3e8b4ead1"],[5898240,"d9f1738e4a8881c52ead27b3e74c3bc97ee7f3577274c04752a5a14be005aa80"],[3747637,"51438dde182bd2664a3dd3a19d52327dafe979aaec731826af5d540b8379ffbc"]];
 const get=document.getElementById('get'),save=document.getElementById('save'),meter=document.getElementById('meter'),state=document.getElementById('state'),caption=document.getElementById('caption');
-const mime='application/vnd.android.package-archive',files=new Array(manifest.length);
-const hex=buffer=>Array.from(new Uint8Array(buffer),x=>x.toString(16).padStart(2,'0')).join('');
-const show=()=>{const n=files.reduce((v,blob)=>v+blob.size,0);meter.value=n;caption.textContent='다운로드 중 · '+Math.floor(100*n/meter.max)+'%';};
-async function fetchPart(i){
- const [size,digest]=manifest[i],path=["v091/00.bin","v091/01.bin","v090/02.bin","v090/03.bin","v090/04.bin","v090/05.bin","v090/06.bin","v090/07.bin","v090/08.bin","v090/09.bin","v090/10.bin","v091/11.bin","v090/12.bin","v090/13.bin","v090/14.bin","v090/15.bin","v090/16.bin","v091/17.bin","v090/18.bin","v090/19.bin","v090/20.bin","v090/21.bin","v090/22.bin","v090/23.bin","v090/24.bin","v090/25.bin","v090/26.bin","v090/27.bin","v090/28.bin","v090/29.bin","v090/30.bin","v090/31.bin","v090/32.bin","v090/33.bin","v090/34.bin","v090/35.bin","v090/36.bin","v090/37.bin","v091/38.bin","v090/39.bin","v091/40.bin","v091/41.bin","v091/42.bin","v090/42.bin","v090/43.bin","v091/45.bin","v091/46.bin","v090/45.bin","v090/46.bin","v090/47.bin","v091/50.bin","v091/51.bin","v091/52.bin","v091/53.bin","v091/54.bin","v091/55.bin","v091/56.bin","v091/57.bin","v091/58.bin","v091/59.bin","v091/60.bin","v091/61.bin","v091/62.bin"][i];
- for(let attempt=0;attempt<3;attempt++){
-  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),60000);
-  try{
-   const response=await fetch(path,{cache:attempt?'reload':'default',signal:controller.signal});
-   if(!response.ok)throw Error('HTTP '+response.status);
-   const data=await response.arrayBuffer();
-   if(data.byteLength!==size||hex(await crypto.subtle.digest('SHA-256',data))!==digest)throw Error('integrity');
-   files[i]=new Blob([data]);show();return;
-  }catch(error){
-   if(attempt===2)throw error;
-   await new Promise(resolve=>setTimeout(resolve,800*(attempt+1)));
-  }finally{clearTimeout(timeout)}
- }
+const mime='application/vnd.android.package-archive';
+const files=new Array(manifest.length),hex=a=>Array.from(new Uint8Array(a),b=>b.toString(16).padStart(2,'0')).join('');
+const cacheName="rising-nine-apk-"+version;
+let cache;
+const bytes=()=>files.reduce((n,f)=>n+f.size,0);
+const report=()=>{
+  const n=bytes(),pc=Math.floor(n*100/meter.max);
+  meter.value=n;caption.textContent='APK 준비 중  ·  '+pc+'%';
+  state.textContent=Math.floor(n/1e6)+' / '+Math.ceil(meter.max/1e6)+' MB 확인 완료  ·  이 화면을 열어 두세요.';
+};
+async function checked(blob,size,expected){
+  if(!blob||blob.size!==size)return false;
+  return hex(await crypto.subtle.digest('SHA-256',await blob.arrayBuffer()))===expected;
+}
+async function getPart(i){
+  const [size,hash]=manifest[i],url=source+String(i).padStart(3,'0')+'.bin';
+  if(cache){
+    try{
+      const previous=await cache.match(url);
+      if(previous){
+        const blob=await previous.blob();
+        if(await checked(blob,size,hash)){files[i]=blob;report();return}
+        await cache.delete(url);
+      }
+    }catch(e){cache=null}
+  }
+  for(let retry=0;retry<4;retry++){
+    const timer=new AbortController(),limit=setTimeout(()=>timer.abort(),90000);
+    try{
+      const res=await fetch(url,{signal:timer.signal,credentials:'omit',cache:'no-store'});
+      if(!res.ok)throw Error('HTTP '+res.status);
+      const blob=await res.blob();
+      if(!await checked(blob,size,hash))throw Error('integrity');
+      if(cache){
+        try{await cache.put(url,new Response(blob))}catch(e){cache=null}
+      }
+      files[i]=blob;
+      report();
+      return;
+    }catch(err){
+      if(retry===3)throw err;
+      await new Promise(done=>setTimeout(done,1200*(retry+1)));
+    }finally{clearTimeout(limit)}
+  }
 }
 async function start(){
- if(get.disabled)return;
- get.disabled=true;meter.hidden=false;show();
- state.textContent='파일을 확인하고 있습니다. 이 화면을 열어 두세요.';
- try{
-  let next=0,failed=false;
-  const worker=async()=>{while(next<files.length&&!failed){const i=next++;if(files[i])continue;try{await fetchPart(i)}catch(e){failed=true}}};
-  await Promise.all([worker(),worker(),worker()]);
-  if(failed||meter.value!==meter.max)throw Error('incomplete');
-  const apk=new Blob(files,{type:mime});if(apk.size!==meter.max)throw Error('size');
-  save.href=URL.createObjectURL(apk);
-  get.hidden=true;meter.hidden=true;save.hidden=false;
-  state.textContent='파일 검증 완료 · 다운로드 폴더를 확인하세요.';
-  save.click();
- }catch(error){
-  get.disabled=false;caption.textContent='이어서 다운로드';
-  state.textContent='파일을 모두 확인하지 못했습니다. 네트워크 연결을 확인하고 다시 시도하세요.';
- }
+  if(get.disabled)return;
+  get.disabled=true;meter.hidden=false;report();
+  try{
+    try{cache=await caches.open(cacheName)}catch(e){cache=null}
+    let next=0,failed=false;
+    const worker=async()=>{while(!failed&&next<files.length){const i=next++;if(files[i])continue;try{await getPart(i)}catch(e){failed=true}}};
+    await Promise.all([worker(),worker(),worker()]);
+    if(failed||bytes()!==meter.max)throw Error('incomplete');
+    // Keep the file as a chain of Blob handles, never one large ArrayBuffer.
+    const apk=new Blob(files,{type:mime});
+    if(apk.size!==meter.max)throw Error('size');
+    save.href=URL.createObjectURL(apk);
+    save.hidden=false;meter.hidden=true;get.hidden=true;
+    state.textContent='검증 완료. 다운로드가 시작되지 않으면 위 버튼으로 APK를 저장하세요.';
+    save.click();
+    try{await caches.delete(cacheName)}catch(e){}
+  }catch(err){
+    get.disabled=false;caption.textContent='이어서 다운로드';
+    state.textContent='일부 파일을 받지 못했습니다. 네트워크와 저장 공간을 확인하고 다시 눌러 주세요.';
+  }
 }
-if(globalThis.crypto&&crypto.subtle&&globalThis.fetch){get.disabled=false;get.addEventListener('click',start)}
-else state.textContent='최신 Chrome이나 Edge 브라우저에서 열어 주세요.';
+if(globalThis.crypto&&crypto.subtle&&globalThis.fetch){
+ get.disabled=false;get.addEventListener('click',start);
+}else state.textContent='갤럭시의 Chrome 또는 삼성 인터넷에서 이 페이지를 열어 주세요.';
 </script>
 </html>
