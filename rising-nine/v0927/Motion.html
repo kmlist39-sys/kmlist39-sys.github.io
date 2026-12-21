@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08141c">
+<title>라이징 나인 0.9.27 · 투구와 주루 비교</title>
+<style>
+:root{color-scheme:dark;--bg:#08141c;--line:#283c49;--ink:#f1f6f7;--sub:#adc3cf;--mint:#78e8ce;--amber:#ffd387;font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);font-size:16px}
+*{box-sizing:border-box}body{margin:0}a{text-decoration:none;color:inherit}button,input,select{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button,select{background:transparent;border:1px solid transparent;border-radius:8px;font-weight:700;min-height:42px;padding:0 13px;white-space:nowrap}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--amber);outline-offset:1px}button:disabled{opacity:.4;cursor:auto}button:hover:not(:disabled),select:hover{background:#183240}button[aria-pressed=true]{border-color:#3a6d68;background:#173c3a;color:var(--mint)}svg{width:20px;height:20px;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.9}svg.play{stroke:none;fill:currentColor}[hidden]{display:none!important}h1,h2,p{margin:0}header,main,footer{width:min(calc(100% - 60px),1100px);margin:auto}header{display:flex;align-items:center;gap:14px;min-height:72px;border-bottom:1px solid var(--line)}.brand{font:bold italic 22px/1 Arial;letter-spacing:-1px}.brand b{color:var(--mint)}.ver{color:var(--sub);font-size:13px;font-weight:bold;font-variant-numeric:tabular-nums}header a{margin-left:auto;color:var(--mint);font-size:14px;font-weight:700;display:flex;gap:6px;align-items:center;min-height:44px}h1{font-size:clamp(23px,3.18vw,38px);letter-spacing:-.045em;margin:26px 0 17px}#scenes{display:flex;gap:6px;margin-bottom:21px;flex-wrap:wrap}#scenes button{font-size:15px;flex:1 0 auto;color:#d4e1e7;background:#10232f;padding:0 12px}#scenes button[aria-pressed=true],#play,#play:hover{color:#072a2a;background:var(--mint)}#deck{background:#0c1d28;border:1px solid var(--line);border-radius:16px;overflow:hidden}#deck:fullscreen{display:flex;flex-direction:column;justify-content:center;align-items:center;background:#03080d;border:none;border-radius:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}#deck:fullscreen>*{width:min(100%,calc((100dvh - 163px) * var(--ar)))}#deck:fullscreen #control{width:min(100%,960px)}#deck:fullscreen #marks,#deck:fullscreen #info{display:none}
+#labels{display:flex;font-size:14px;font-weight:700;min-height:37px;align-items:center;font-variant-numeric:tabular-nums}#labels>span{flex:1;text-align:center}#former{color:var(--sub)}#latest{color:var(--mint)}#window{position:relative;aspect-ratio:var(--ar);background:#04090f;overflow:hidden;cursor:pointer}#window video{width:100%;height:100%;object-fit:fill;display:block}#deck[data-pair=both] #window::before{content:"";position:absolute;z-index:1;width:2px;left:50%;margin-left:-1px;background:#06141e;top:0;bottom:0}#deck[data-pair=new] video,#deck[data-pair=old] video{width:200%;max-width:none}#deck[data-pair=new] video{transform:translateX(-50%)}#deck[data-pair=new] #former,#deck[data-pair=old] #latest,#deck[data-pair=solo] #former{display:none}#deck[data-pair=solo] #views{display:none}#status{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:10px 16px;background:#010911cf;border-radius:7px;text-align:center;pointer-events:none}#angles{display:flex;gap:5px;padding:6px 8px 0;justify-content:center;align-items:center}#angles button{font-size:14px;min-height:38px}#deck:fullscreen #angles{display:none}#control{padding:6px 18px 12px;width:100%}.row{display:flex;align-items:center;justify-content:space-between;gap:8px}.timeline{gap:14px}#range{appearance:none;background:linear-gradient(90deg,var(--mint) var(--pc,0%),#344c5a var(--pc,0%)) center/100% 4px no-repeat;flex:1;min-width:0;height:34px;margin:0;touch-action:pan-y}#range::-webkit-slider-thumb{appearance:none;background:#eafff9;width:15px;height:15px;border-radius:50%;box-shadow:0 0 0 3px #214740}#read{color:var(--ink);font:700 14px/1.2 ui-monospace,Consolas,monospace;white-space:nowrap}#read span{color:#89a4b4}.controls,.seg{display:flex;gap:4px;align-items:center}.seg{background:#06121a;padding:3px;border-radius:10px}.seg button{min-height:37px;color:var(--sub);font-size:14px;padding:0 14px}.controls button,#wide,#mute,#speed{border-color:var(--line)}#play{padding:0 22px;min-width:84px;display:flex;align-items:center;justify-content:center;gap:5px}#speed{background:#0a1b26;font-variant-numeric:tabular-nums;color:var(--ink);font-size:15px;padding:0 6px}#transport{margin:4px 0 0;flex-wrap:wrap}#now{margin-right:auto}#marks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:10px 16px;border-top:1px solid var(--line)}#marks button{font-size:14px;color:var(--sub);flex:auto;padding:0 9px;min-height:42px}#marks button span{font-size:12px;color:#85a7bb;font-family:ui-monospace,monospace;display:inline-block;margin-right:8px}#marks button[aria-current=true]{color:var(--amber);background:#2b2c25}#marks button[aria-current=true] span{color:#ebbc6d}#info{position:relative;padding:18px 22px 22px;border-top:1px solid var(--line)}h2{font-size:20px;letter-spacing:-.035em;word-break:keep-all}#note,footer{font-size:15px;line-height:1.7;word-break:keep-all;color:var(--sub)}#note{margin-top:8px}footer{font-size:13px;text-align:center;margin:19px auto 34px}footer a{margin-top:9px;color:var(--mint);display:inline-block;padding:8px;font-size:14px;font-weight:700}#raw{text-decoration:underline;text-underline-offset:4px;float:right;color:var(--mint);font-size:13px;padding:3px 0 8px 8px}noscript{display:block;margin:20px}
+@media(max-width:870px){#scenes{display:grid;grid-template-columns:repeat(4,1fr)}.seg button{padding:0 9px}#now{margin:0}.controls button,#wide,#mute{padding:0 10px}}
+@media(max-width:660px){header,main,footer{width:calc(100% - 24px)}header{min-height:53px;gap:8px}.brand{font-size:18px}.ver{font-size:12px}header a{font-size:13px}h1{margin:18px 0 12px;font-size:23px}#scenes{gap:5px;margin-bottom:13px}#scenes button{padding:0 2px;min-height:39px;font-size:13px;letter-spacing:-.04em}#deck{border-radius:11px}#labels{font-size:12px;min-height:32px}#control{padding:2px 10px 10px}.timeline{gap:9px}#read{font-size:12px}#transport{gap:7px 3px}#views{order:3;width:100%}.seg button{flex:1;font-size:13px;min-height:36px}#play{min-width:64px;padding:0 7px;font-size:14px}.controls{gap:3px}.controls button,#wide,#mute{padding:0 9px}#speed{font-size:14px;padding:0 2px}#marks{display:grid;grid-template-columns:repeat(3,1fr);padding:7px;gap:3px}#marks button{font-size:13px;padding:0 2px;min-height:38px;letter-spacing:-.04em}#marks button span{font-size:11px;margin-right:5px}#info{padding:13px}#note{font-size:14px;line-height:1.58}h2{font-size:17px}footer{margin-top:14px;line-height:1.55;font-size:12px}#deck:fullscreen>*{width:min(100%,calc((100dvh - 200px) * var(--ar)))}}
+@media(max-width:366px){#scenes button,#marks button{font-size:12px}.controls button,#wide,#mute{padding:0 6px}header a{font-size:12px}#play{min-width:54px;font-size:13px}#marks button span{margin-right:4px;font-size:10px}.brand{font-size:16px}#raw{float:none;display:inline-block;padding-left:0}}
+@media(orientation:landscape) and (max-height:550px){#deck:fullscreen #views{width:auto;order:0}#deck:fullscreen #transport{flex-wrap:nowrap}#deck:fullscreen #control{padding:0 12px 5px}#deck:fullscreen>*{width:min(100%,calc((100dvh - 132px) * var(--ar)))}#deck:fullscreen #labels{min-height:25px}}
+@media(min-width:820px){#deck:not(:fullscreen):is([data-pair=old],[data-pair=new]) #window{max-height:66vh;width:auto;margin:auto}#deck:not(:fullscreen):is([data-pair=old],[data-pair=new]) #window video{height:100%}}
+</style>
+</head>
+<body>
+<header><div class="brand">RISING <b>NINE</b></div><span class="ver">0.9.27</span><a href="https://kmlist39-sys.github.io/rising-nine/?v=0927">APK 받기 <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></header>
+<main>
+<h1>투구와 주루, 한 프레임씩</h1>
+<nav id="scenes" aria-label="장면 고르기"></nav>
+<section id="deck" aria-label="동작 비교 재생기" style="--ar:2.642" data-pair="both">
+<div id="labels"><span id="former">이전 · 0.9.26</span><span id="latest">수정 · 0.9.27</span></div>
+<div id="window"><video id="film" playsinline preload="auto" muted></video><p id="status" role="status">영상 불러오는 중</p></div>
+<div id="angles" role="group" aria-label="달리기 각도 변경" hidden><button data-angle="sprint">옆에서</button><button data-angle="front">정면에서</button></div>
+<div id="control">
+<div class="row timeline"><input id="range" type="range" min="0" max="161" value="0" aria-label="재생 프레임"><output id="read" for="range" aria-live="off"></output></div>
+<div class="row" id="transport">
+<div class="controls" id="now">
+<button id="back" type="button" title="이전 프레임" aria-label="이전 프레임"><svg viewBox="0 0 24 24"><path d="M5 5v14m14-14L9 12l10 7z"/></svg></button><button id="play" type="button" aria-label="재생">재생</button><button type="button" id="next" title="다음 프레임" aria-label="다음 프레임"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7z"/></svg></button></div>
+<div id="views" class="seg" role="group" aria-label="비교 화면 고르기"><button data-view="both">나란히</button><button data-view="old">이전만</button><button data-view="new">수정만</button></div>
+<div class="controls">
+<select id="speed" aria-label="재생 속도"><option value=".25">0.25배</option><option value=".5" selected>0.5배</option><option value="1">1배</option></select>
+<button id="mute" aria-label="소리 켜기" hidden>소리</button>
+<button id="wide" title="전체 화면" aria-label="전체 화면"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button></div></div>
+</div>
+<nav id="marks" aria-label="동작별 프레임 선택"></nav>
+<section id="info"><a id="raw" target="_blank" rel="noopener">영상 열기 ↗</a><h2 id="title"></h2><p id="note"></p></section>
+</section>
+</main>
+<footer>언리얼 엔진에서 같은 상황을 촬영했습니다. 비교 영상은 무음이며 인트로는 초당 30장, 경기 동작은 60장입니다.<br>재생 버튼 양옆의 화살표를 누르면 한 프레임씩 이동합니다. 키보드의 ← → 키도 사용할 수 있습니다.<br><a href="https://kmlist39-sys.github.io/rising-nine/v0926/Players.html">선수 20명의 얼굴과 표정 비교하기 ↗</a></footer>
+<noscript><a href="Pitch.mp4">투구 비교 영상 열기</a> · <a href="Opening.mp4">새 인트로 열기</a></noscript>
+<script>
+"use strict";
+const clips = [
+{key:"pitch",src:"Pitch",tab:"투구 비교",name:"앞발을 딛고, 공을 놓기까지",fps:60,n:162,w:856,h:648,pair:true,
+ note:"앞발을 디딘 뒤 골반이 먼저 돌고 어깨와 던지는 팔이 따라옵니다. 공을 놓은 뒤에는 상체를 숙이며 뒷발이 앞쪽으로 넘어갑니다.",
+ marks:[[0,"세트"],[18,"무릎 들기"],[42,"앞발 착지"],[50,"릴리스"],[64,"팔로스루"],[87,"균형 회복"]]},
+{key:"intro",src:"Intro",tab:"인트로 비교",name:"마운드를 옆에서 잡은 새 인트로",fps:30,n:71,w:896,h:504,pair:true,
+ note:"얼굴에서 전신으로 카메라가 빠집니다. 투수가 공을 던진 뒤에도 잠시 마운드에 머물러 뒷다리가 올라가는 모습까지 담았습니다.",
+ marks:[[0,"시선"],[19,"다리 들기"],[41,"앞발 착지"],[49,"릴리스"],[57,"뒷발 들기"],[60,"공 추적"]]},
+{key:"sprint",src:"Sprint",tab:"전력 질주",name:"발끝으로 땅을 밀고 나가는 순간",fps:60,n:107,w:612,h:648,pair:true,
+ note:"2루를 노리는 주자가 발끝으로 땅을 밉니다. 뒤꿈치는 허벅지 아래로 접히고, 반대편 팔이 앞으로 나옵니다.",
+ marks:[[0,"출발 직후"],[19,"착지"],[24,"지면 밀기"],[31,"다리 회수"],[45,"다음 보폭"],[80,"발 떼기"]]},
+{key:"trot",src:"Trot",tab:"홈런 주루",name:"홈런 후 여유로운 발걸음",fps:60,n:107,w:612,h:648,pair:true,
+ note:"전력 질주보다 보폭을 줄이고 팔을 가볍게 흔듭니다. 몸통이 돌아갈 때 고개와 손목이 서로 다른 박자로 따라갑니다.",
+ marks:[[0,"2루 통과 후"],[18,"오른발"],[32,"왼발"],[51,"지면 밀기"],[81,"리듬"]]},
+{key:"delivery",src:"Delivery",tab:"투수 시점",name:"마운드 뒤에서 본 투구",fps:60,n:149,w:1152,h:648,
+ note:"경기 중 투수 카메라로 포수까지 한 번에 봅니다. 공이 손을 떠난 다음 몸의 무게가 앞다리에 실리고, 다시 수비 자세를 잡습니다.",
+ marks:[[0,"준비"],[19,"균형 잡기"],[42,"앞발 착지"],[50,"릴리스"],[59,"공 이동"],[85,"수비 준비"]]},
+{key:"third",src:"Third",tab:"3루",name:"코치의 손을 맞추며 3루를 돌아서",fps:60,n:144,w:1152,h:648,
+ note:"코치가 손을 올리면 주자가 베이스를 밟으며 손바닥을 마주칩니다. 손을 내린 뒤에는 다시 홈을 바라봅니다.",
+ marks:[[0,"접근"],[70,"시선 돌리기"],[85,"하이파이브"],[103,"방향 전환"],[129,"홈으로"]]},
+{key:"plate",src:"Plate",tab:"홈인",name:"홈을 밟고 동료 앞으로",fps:60,n:177,w:1152,h:648,
+ note:"포수와 마중 나온 동료 사이로 주자가 보이도록 카메라를 옮겼습니다. 홈을 밟는 발과 그다음 하이파이브를 따라가 보세요.",
+ marks:[[0,"홈으로"],[44,"카메라 전환"],[82,"마지막 보폭"],[99,"홈인"],[118,"하이파이브"],[146,"축하"]]},
+{key:"opening",src:"Opening",tab:"인트로 전체",name:"첫 타석의 밤",fps:30,n:271,w:1152,h:648,audio:true,
+ note:"투수의 시선에서 공의 회전, 타자의 스윙까지 이어지는 게임 시작 장면입니다. 소리 버튼을 누르면 관중의 함성과 타격음이 들립니다.",
+ marks:[[0,"경기장"],[45,"마운드"],[64,"와인드업"],[94,"릴리스"],[105,"공 추적"],[146,"타격"],[183,"타이틀"]]}
+];
+const front={...clips.find(c=>c.key==="sprint"),key:"front",src:"HeadOn",w:504,n:99,name:"정면에서 본 팔과 무릎",note:"같은 달리기를 정면에서 봅니다. 팔이 몸 중앙을 크게 가로지르지 않고, 무릎과 발끝이 달려가는 쪽을 향하는지 확인해 보세요."};
+const $=id=>document.getElementById(id);
+const film=$('film'),deck=$('deck'),range=$('range'),marks=$('marks'),scenes=$('scenes'),statusText=$('status');
+let active,frame=0,ready=false,timer=0,requested=0,markers=[],seq=0;
+const pair=Array.from(document.querySelectorAll('[data-view]'));
+function layout(mode){
+  deck.dataset.pair=mode;
+  deck.style.setProperty('--ar',String(active.w/active.h*(mode==='both'?2:1)));
+  pair.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===mode)));
+}
+pair.forEach(b=>b.onclick=()=>layout(b.dataset.view));
+function clamp(n){return Math.max(0,Math.min(active.n-1,Math.round(n)))}
+function show(n){
+  const f=clamp(n);frame=f;range.value=String(f);range.style.setProperty('--pc',f/(active.n-1)*100+'%');
+  range.setAttribute('aria-valuetext',(f+1)+'번째 프레임');
+  $('read').innerHTML=String(f+1).padStart(3,'0')+' <span>/ '+active.n+'</span>';
+  $('next').disabled=f===active.n-1;$('back').disabled=f===0;
+  markers.forEach((b,i)=>b.setAttribute('aria-current',String(f>=active.marks[i][0]&&(i===markers.length-1||f<active.marks[i+1][0]))));
+}
+function seek(n){
+  film.pause();requested=clamp(n);
+  if(ready)film.currentTime=(requested+.18)/active.fps;
+  show(requested);
+}
+function updatePlay(){
+  const state=film.paused;
+  $('play').textContent=state?'재생':'정지';
+  $('play').setAttribute('aria-label',state?'재생':'일시 정지');
+}
+function tick(){
+  if(film.paused)return;
+  show(Math.floor(film.currentTime*active.fps+.0001));
+  timer=requestAnimationFrame(tick);
+}
+function notify(s){statusText.hidden=!s;statusText.textContent=s}
+function toggle(){
+  if(film.error){openClip(active);return}
+  if(!film.paused){film.pause();return}
+  if(frame===active.n-1)seek(0);
+  film.playbackRate=Number($('speed').value);
+  const token=seq;
+  film.play().catch(e=>{if(token===seq&&e.name!=='AbortError')notify('재생하려면 한 번 더 누르세요.')});
+}
+$('play').onclick=toggle;$('window').onclick=toggle;
+$('next').onclick=()=>seek(frame+1);$('back').onclick=()=>seek(frame-1);
+$('speed').onchange=()=>{film.playbackRate=Number($('speed').value)};
+function sound(){const s=film.muted?'소리 켜기':'소리 끄기';$('mute').setAttribute('aria-label',s);$('mute').textContent=s;$('mute').setAttribute('aria-pressed',String(!film.muted))}
+$('mute').onclick=()=>{film.muted=!film.muted;sound()};
+range.oninput=()=>seek(Number(range.value));
+range.onpointerdown=()=>film.pause();
+film.onplay=()=>{cancelAnimationFrame(timer);updatePlay();tick()};
+film.onplaying=()=>notify('');
+film.onpause=()=>{cancelAnimationFrame(timer);updatePlay()};
+film.onended=()=>{show(active.n-1);updatePlay()};
+film.onerror=()=>{if(film.error)notify('불러오지 못했습니다. 다시 시도하려면 누르세요.')};
+film.onloadedmetadata=()=>{
+  if(!film.currentSrc.endsWith('/'+active.src+'.mp4'))return;
+  ready=true;film.playbackRate=Number($('speed').value);
+  if(requested)film.currentTime=(requested+.18)/active.fps;
+};
+film.onloadeddata=()=>notify('');
+$('wide').hidden=!document.fullscreenEnabled;
+$('wide').onclick=async()=>{
+  try{if(document.fullscreenElement)await document.exitFullscreen();else await deck.requestFullscreen()}
+  catch{window.open(film.src,'_blank','noopener')}
+};
+document.onfullscreenchange=()=>{
+  $('wide').title=document.fullscreenElement?'원래 크기':'전체 화면';
+  $('wide').setAttribute('aria-label',$('wide').title);
+};
+const angleButtons=Array.from(document.querySelectorAll('[data-angle]'));
+angleButtons.forEach(b=>b.onclick=()=>{
+ const choice=b.dataset.angle;
+ if(active.key===choice)return;
+ const was=frame,view=deck.dataset.pair,rate=$('speed').value;
+ try{history.replaceState(null,'','#'+choice)}catch{}
+ openClip(choice==='front'?front:clips.find(c=>c.key===choice));
+ layout(view);$('speed').value=rate;seek(was)
+});
+function openClip(item){
+  seq++;film.pause();ready=false;active=item;requested=0;
+  $('angles').hidden=item.key!=='sprint'&&item.key!=='front';
+  angleButtons.forEach(b=>b.setAttribute('aria-pressed',String(item.key===b.dataset.angle)));
+  document.querySelectorAll('[data-clip]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.clip===(item.key==='front'?'sprint':item.key))));
+  layout(item.pair?'both':'solo');$('latest').textContent=item.pair?'수정 · 0.9.27':'0.9.27 · '+item.fps+' fps';
+  $('title').textContent=item.name;$('note').textContent=item.note;
+  marks.replaceChildren();markers=item.marks.map(([at,name])=>{
+    const b=document.createElement('button');
+    b.innerHTML='<span>'+String(at+1).padStart(3,'0')+'</span>'+name;
+    b.onclick=()=>seek(at);marks.append(b);return b;
+  });
+  range.max=String(item.n-1);show(0);updatePlay();
+  notify('영상 불러오는 중');
+  film.setAttribute('aria-label',item.name);
+  film.muted=true;$('mute').hidden=!item.audio;sound();
+  $('speed').value=item.pair?'.5':'1';
+  film.defaultPlaybackRate=Number($('speed').value);
+  film.src=item.src+'.mp4';$('raw').href=film.src;film.load();
+}
+clips.forEach(item=>{
+  const b=document.createElement('button');b.dataset.clip=item.key;b.textContent=item.tab;
+  b.onclick=()=>{if(item===active){seek(0);return}
+    try{history.replaceState(null,'','#'+item.key)}catch{}
+    openClip(item)
+  };
+  scenes.append(b);
+});
+const link=()=>openClip(location.hash==='#front'?front:clips.find(c=>c.key===location.hash.slice(1))||clips[0]);
+window.addEventListener('hashchange',link);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)film.pause()});
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.target.matches('select,input'))return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(frame+(e.key==='ArrowLeft'?-1:1))}
+  else if(e.code==='Space'&&!e.target.matches('a,button')){e.preventDefault();toggle()}
+});
+link();
+</script>
+</body></html>
