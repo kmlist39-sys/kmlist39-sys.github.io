@@ -1,0 +1,50 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>강다은 코치의 한마디 · 라이징 테니스</title><meta name="theme-color" content="#081222"><link rel="icon" href="promo/court-icon.png"><style>
+*{box-sizing:border-box}body{margin:0;color:#f4faff;background:#081222 radial-gradient(ellipse 75% 60% at 20% 0,#133860,transparent) no-repeat;font:16px/1.5 'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color-scheme:dark}
+a{color:inherit;text-decoration:none}button{font:inherit;font-weight:bold;cursor:pointer;touch-action:manipulation;border:1px solid #385172;border-radius:12px;background:#142942;color:#f8fbff;padding:11px 14px}
+header,main{max-width:1180px;margin:auto;padding:18px 3.7%}header{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ffffff22}header img{width:46px;border-radius:11px}header strong{display:block;font:italic 900 19px 'Arial Black',Arial,sans-serif}header span{color:#ccff32}header a{margin-left:auto;color:#061930;background:#c4fc27;font-size:14px;border-radius:10px;font-weight:800;padding:10px 14px}
+main{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(286px,1fr);gap:32px;padding-bottom:42px}article{align-self:start;position:sticky;top:16px}h1{font-size:clamp(23px,3vw,35px);letter-spacing:-1px;margin:4px 0 16px}
+h2{font-size:20px;margin:8px 0 14px}.now{color:#61ecff;font-size:14px;font-weight:bold}.panel{position:relative;border-radius:17px;overflow:hidden;border:1px solid #3a597d}
+video,.hero{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}.cover{position:relative}.cover:after{position:absolute;inset:0;content:"";background:linear-gradient(0deg,#05132cde,transparent 63%)}.hero{object-position:center}
+#bur{position:absolute;left:17px;bottom:13px;z-index:2;font-weight:bold;font-size:15px}.bar{display:flex;align-items:center;gap:6px;margin:14px 0 0;flex-wrap:wrap}#play{flex:1;border-color:#c4fc27;background:#c4fc27;color:#091d33}
+audio{width:100%;display:block;margin-top:14px;height:43px}#words{background:#132943;padding:16px 19px;border-radius:12px;font-size:17px;word-break:keep-all;min-height:100px;white-space:pre-line;line-height:1.65}
+.list{display:grid;gap:7px}.list button{display:flex;align-items:center;padding:12px 13px;font-size:15px;text-align:left;background:#101f34;border-color:#2c425f}.list button span{font:700 14px Consolas,monospace;flex:0 0 34px;color:#99b6ce}.list button::after{content:"▶";font-size:13px;color:#6dd8ff;margin-left:auto}.list button[aria-pressed=true]{border-color:#ccff32;background:#1c3445;color:#d4ff48}
+footer{display:flex;align-items:center;gap:10px;color:#b4cde4;font-size:13px;margin-top:18px}footer img{width:29px}button:hover{border-color:#6dd8ff}button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+[hidden]{display:none!important}@media(max-width:770px){main{grid-template-columns:1fr;gap:8px}header{padding-top:13px;padding-bottom:13px}header strong{font-size:15px}header a{padding:9px 11px}header img{width:38px}article{position:static}.bar button{font-size:14px;padding:11px 10px}#words{font-size:16px;min-height:0;margin:12px 0}header,main{padding-left:14px;padding-right:14px}}
+</style></head>
+<body><header><img src="promo/court-icon.png" alt=""><strong>RISING <span>TENNIS</span></strong><a href="./">영상 모아보기 →</a></header>
+<main><article id="player"><div class="now">강다은 코치의 한마디 · <span id="counter"></span></div><h1 id="name"></h1>
+<div class="panel"><div id="cover" class="cover"><img class="hero" src="promo/RisingTennis-Coach-All-24.jpg" alt="테니스 코트"><div id="bur">대회 전, 코치와 함께</div></div><video id="movie" hidden controls playsinline preload="none"></video></div>
+<div class="bar"><button id="prev" aria-label="이전 대회">◀</button><button id="play">▶ 성우 듣기</button><button id="next" aria-label="다음 대회">▶</button><button id="view">경기 영상</button></div>
+<audio id="sound" preload="none" controls></audio>
+<div id="words" aria-live="polite"></div>
+<label><input id="repeat" type="checkbox"> 다음 대회 이어 듣기</label>
+<footer><img src="promo/all.jpg" alt="전체이용가" onerror="this.hidden=true"><span>전체이용가 · 확률형 아이템 포함</span></footer>
+</article><section><h2>대회 24편</h2><div id="list" class="list"></div></section></main>
+<script>
+const data=[["새봄 고교 오픈","처음이라 떨려?\n나도 그랬어. 라켓을 거꾸로 쥐었잖아.","자, 우리 운동장에 그어 놓은 하얀 선 기억나지?\n거길 봐."],["전국 종별 선수권","어, 비 그쳤다!\n잠깐, 이리 와 봐. 여기 대진표.","너랑 시온이, 둘 다 결승까지 가야 만나겠는데?"],["전국 고교 마스터스","이거 봐. 후배들이 사진 한 장만 찍어 달래.","근데 조건이 있대.\n꼭… 우승컵 들고!"],["인천 챌린지","아까 버스에서 뭘 그렇게 보나 했더니,\n세계 랭킹이었어?","인천에서 우승하면 십오 점이야.\n네 이름도 올려 보자."],["부산 블루 오픈","주영 선배가 네 경기 영상, 세 번이나 돌려 봤대.","네트 앞으로 바짝 붙으면… 알지?\n머리 위로 툭!"],["창원 여자 오픈","그 파란 실, 아직도 차고 다녀?\n시온이도 찼더라.","둘이 두 번씩만 이기면 준결승에서 만나."],["순창 클레이 컵","손잡이 좀 봐.\n여기 쏙 들어간 데 있지?","거기 엄지 얹어 봐. 어때?\n노을이 라켓, 이제 좀 편하지?"],["제주 윈드 오픈","해나가 서브 넣기 전에 어딜 보는지 알아?","저기, 깃발.\n어, 바람 바뀐다! 토스는 몸에 조금만 더 붙여."],["서울 인터내셔널","한빛고 깃발 보이지?\n나 오늘 저기 맨 위에 앉을 거야.","내 목소리가 여기까지 들리겠냐고?\n한번 봐!"],["오세아니아 오픈","새벽 네 시에 같이 치자고 문자 보낸 게… 너였어?","마침 나도 잠이 안 오더라.\n자, 공 하나 줘 봐."],["도하 펄 오픈","누라가 띄운 공, 조명에 가려서 안 보였지?","한 발 옆으로. 그래, 거기!\n이제 자신 있게 내리꽂아!"],["사막의 별 마스터스","벌써 물 다 마셨어?\n자, 이거 레아가 두고 간 얼음이야.","둘이 결승에서 만나면…\n그땐 네가 챙겨 줘."],["마이애미 베이 컵","잠깐, 이 사진 너야?\n옆에 얜… 하나잖아!","하나는 네가 먼저 움직이길 기다려.\n끝까지 보고 가자."],["마드리드 클레이 컵","좀 길었지?\n여기 마드리드에선 공이 더 멀리 날아가.","저기 접어 놓은 수건 보이지?\n딱 저만큼만 안쪽으로."],["리비에라 컵","나 저거 향수인 줄 알았어.\n안나가 든 작은 병 말이야.","아버지가 저 안에 코트 흙을 담아 주셨대.\n멋있지?"],["로마 클래식","나야. 내 자리 비어 있다고 자꾸 그쪽만 보지 말고.","우리 약속한 거 있지?\n발부터 멈추지 마. 알았지?"],["파리 그랜드 오픈","노엘은 저 순간이 제일 좋대.\n발자국 하나 없는 코트.","오늘은 네가 제일 먼저 발자국 남기고 와."],["노팅엄 그린 컵","지금 로빈이 친 공 봤어?\n딱 신발 끈 높이였지?","잔디에선 기다리면 늦어.\n반 발만 먼저 들어가 봐."],["이스트본 코스트","너랑 타니, 저 등대까지 뛰고 왔다고?\n아침부터?","그래서… 누가 먼저 들어왔는데?"],["런던 잔디 선수권","오로라가 네트로 붙으면,\n어디가 비지?","부산에서 우리 해 봤잖아.\n그래, 머리 위로 툭!"],["워싱턴 서머 컵","앞줄에 저 꼬마 봐.\n너 응원하랴, 아키 응원하랴…","양손이 다 바쁘네!\n우리 공 하나만 더 받아 주자."],["퍼시픽 마스터스","한빛고 후배가 편지에 이런 걸 물었네.","“선배는 지고 나면 뭐부터 연습하세요?” …\n뭐라고 답해 줄까?"],["신시내티 마스터스","수첩에 딱 한 줄 남았네.\n뉴욕 가서 쓰려고 아껴 뒀어?","그럼 다니아 서브 받아 낸 얘긴… 어디다 쓰지?"],["뉴욕 스타 오픈","우리, 운동장에 그어 놓은 하얀 선 기억나?","거기서 시작해서 뉴욕까지 왔네.\n정말 자랑스럽다."]], el=id=>document.getElementById(id);
+const sound=el('sound'),movie=el('movie'), pad=i=>String(i).padStart(2,'0');
+let idx=-1,visual=false;
+function change(n,action=false,isVideo=false){
+ n=(n+data.length)%data.length;
+ sound.pause();movie.pause();
+ if(idx!==n){
+  idx=n;sound.src='coach/brief_'+pad(idx)+'.mp3';movie.src='coach/at'+pad(idx)+'.mp4';
+  el('counter').textContent=pad(idx+1)+' / 24';
+  el('name').textContent=data[idx][0];el('words').textContent=data[idx].slice(1).join('\n');
+  [...el('list').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===idx)));
+  if(location.protocol.startsWith('http')) history.replaceState(null,'','#'+(idx+1));
+ }
+ visual=isVideo;el('cover').hidden=visual;movie.hidden=!visual;sound.hidden=visual;
+ el('view').textContent=visual?'영상 다시 보기':'대회 영상';
+ if(action){const p=visual?movie:sound;p.currentTime=0;p.play().catch(()=>{});if(innerWidth<771)el('player').scrollIntoView({block:'start'})}
+}
+data.forEach(([title],i)=>{const b=document.createElement('button'),s=document.createElement('span');s.textContent=pad(i+1);b.append(s,title);b.onclick=()=>change(i,true,visual);el('list').append(b)});
+el('view').onclick=()=>change(idx,true,true);
+el('play').onclick=()=>{if(visual)change(idx,true,false);else if(!sound.paused)sound.pause();else sound.play().catch(()=>{})};
+sound.onplay=()=>{movie.pause();el('play').textContent='Ⅱ 일시 정지'};
+sound.onpause=()=>{el('play').textContent='▶ 성우 듣기'};
+movie.onplay=()=>sound.pause();
+sound.onended=movie.onended=()=>{if(el('repeat').checked&&idx<23)change(idx+1,true,visual)};
+el('prev').onclick=()=>change(idx-1,true,visual);el('next').onclick=()=>change(idx+1,true,visual);
+const entry=Number(location.hash.slice(1));change(entry>=1&&entry<=24&&Number.isInteger(entry)?entry-1:0);
+</script></body></html>
