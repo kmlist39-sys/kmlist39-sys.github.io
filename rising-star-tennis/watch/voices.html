@@ -1,0 +1,80 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#081225">
+<meta name="color-scheme" content="dark"><title>선수와 중계진 목소리 · 라이징 테니스</title>
+<link rel="icon" href="promo/court-icon.png"><style>
+*{box-sizing:border-box}html{min-height:100%;color:#f6f9ff;background:#080f1d;font:16px 'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif}body{margin:0;background:radial-gradient(ellipse 100% 700px at 20% -260px,#245078,transparent)}
+button,a,input{font:inherit;touch-action:manipulation}a,button{cursor:pointer;border:0;text-decoration:none;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #92f9ec;outline-offset:2px}button:active{transform:scale(.99)}button:hover,a:hover{filter:brightness(1.12)}
+.wrap{width:min(1090px,100%);padding:0 clamp(14px,3vw,30px) 48px;margin:auto}header,nav,.row,.ctrl,.top,.choice,.foot{display:flex;align-items:center}header{gap:12px;padding:20px 0 17px}header img{width:41px;height:41px;border-radius:11px}header b{font:italic 1000 20px/1 Arial,sans-serif;letter-spacing:-.7px}header em{color:#aaff31}
+header a{margin-left:auto;font-weight:700;color:#c3e6ff;font-size:14px}nav{gap:6px;background:#07112680;padding:5px;border:1px solid #223a56;border-radius:15px;margin:0 0 19px}
+nav>*{display:flex;align-items:center;justify-content:center;gap:8px;flex:1;min-height:45px;border-radius:11px;background:none;color:#a9bdd7;font-weight:750}nav small{font:700 13px Arial;color:#84f2ff}
+nav [aria-pressed=true]{color:#07183b;background:#baf64d;box-shadow:inset 0 -2px 1px #8fc83e}nav [aria-pressed=true] small{color:#426600}
+main{display:grid;grid-template-columns:minmax(320px,42%) minmax(0,1fr);gap:26px;align-items:start}
+aside{position:sticky;top:12px;z-index:3;background:#0f2039;border:1px solid #284666;box-shadow:0 10px 28px #0209196b;border-radius:21px;overflow:hidden}
+.stage{min-height:236px;position:relative;isolation:isolate;padding:144px 21px 9px;background:linear-gradient(0deg,#0f2039 1%,#0f2039b8 34%,#08112214 78%),url(promo/RisingTennis-Intro.jpg) 50% 55%/cover}
+body.cast .stage{background-image:linear-gradient(0deg,#0f2039 2%,#0b1e38cb 32%,#07122635 80%),url(promo/booth.jpg);background-position:50% 55%}
+#counter{position:absolute;top:15px;left:15px;font:800 13px Arial;background:#061326d9;color:#eefaff;border-radius:8px;padding:7px 10px}
+#role{font-size:13px;font-weight:800;color:#9ff9e2}h1{margin:6px 0 0;font-size:clamp(25px,2.35vw,33px);font-weight:900;word-break:keep-all;line-height:1.3;letter-spacing:-.7px;text-shadow:0 2px 5px #06162c}
+.deck{padding:10px 21px 17px}.bar{background:#294260;margin:3px 1px 16px;height:5px;border-radius:7px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#41eade,#cbfc49);transform:scaleX(0);transform-origin:left}
+.ctrl{gap:8px}.ctrl button{display:grid;place-items:center;background:#203a5a;height:48px;border-radius:12px;font-weight:800;min-width:48px}#play{flex:1;background:#c2fc47;color:#0a1a2e}
+.foot{justify-content:space-between;gap:8px;color:#cadaed;font-size:14px;margin-top:15px}.foot label{display:flex;align-items:center;gap:7px;cursor:pointer}input{width:17px;height:17px;margin:0;accent-color:#bcfa52}.foot a{color:#9bdeff;font-weight:700}.note{padding:13px 2px 2px;font-size:13px;line-height:1.65;color:#9fb3cd}
+.top{gap:10px;justify-content:space-between;padding:6px 0 13px}.top h2{font-size:20px;margin:0;letter-spacing:-.5px}#section{font-size:13px;color:#95b3d1}#list{display:grid;gap:8px}
+.row{gap:12px;min-height:63px;border:1px solid #1f3651;border-radius:14px;background:#0f1c30;padding:9px 12px;scroll-margin-top:24px}
+.row:has([aria-current=true]){background:linear-gradient(115deg,#183e4f,#102943);border-color:#3eb4bc}
+.row>b{font-size:16px;letter-spacing:-.3px}.no{font:bold italic 15px Arial;color:#7296b7;min-width:17px}
+.choice{gap:6px;margin-left:auto}#list button{display:flex;align-items:center;justify-content:center;gap:6px;background:#1b3350;color:#cee0f7;min-height:42px;border-radius:10px;min-width:59px;font-weight:750;padding:7px 11px}#list button span{font-size:12px}
+#list button[aria-current=true]{background:#83f3e7;color:#09213c}
+#list fieldset{display:grid;grid-template-columns:1fr 1fr;gap:8px;min-width:0;padding:0;border:0;margin:0 0 11px}
+legend{padding:0 0 10px;font-size:15px;font-weight:800;color:#8ce5f2}#list fieldset button{justify-content:flex-start;line-height:1.4;text-align:left;font-size:14px;word-break:keep-all;background:#11243d;padding:12px;min-height:52px;scroll-margin-top:24px}#list fieldset [aria-current=true]{background:#83f3e7}
+@media(max-width:800px){.wrap{padding-bottom:24px}main{display:block}aside{top:0;box-shadow:0 7px 18px #030d1fea}header{padding:12px 0}header b{font-size:17px}header img{width:34px;height:34px}header a{font-size:13px}
+nav{margin-bottom:11px;gap:1px;padding:4px}nav>*{min-height:40px;font-size:14px;gap:5px}nav small{font-size:12px}.stage{min-height:124px;padding:64px 14px 5px;background-position:center 46%}#counter{left:auto;right:11px;top:10px;font-size:12px;padding:5px 8px}h1{margin-top:3px;font-size:23px}.deck{padding:0 14px 13px}.bar{margin:5px 0 10px}.ctrl button{height:43px;min-width:44px}.foot{margin-top:11px;font-size:13px}.note{display:none}.top{padding-top:18px}.top h2{font-size:18px}.row{gap:8px;min-height:59px;padding:7px 10px}.row>b{font-size:15px}#list button{min-width:49px;padding:6px 9px}#list fieldset button{font-size:14px;min-height:50px;padding:9px;gap:5px}#list fieldset button,.row{scroll-margin-top:265px}}
+@media(max-height:560px){aside{position:relative;top:0}}@media(max-width:351px){nav small{display:none}.wrap{padding-inline:9px}.row>b{font-size:14px}.choice{gap:4px}#list button{min-width:44px}header{gap:7px}header b{font-size:15px}}
+</style></head><body><div class="wrap">
+<header><img src="promo/court-icon.png" alt=""><b>RISING <em>TENNIS</em></b><a href="./?v=24">영상 모아보기 →</a></header>
+<nav aria-label="성우 선택"><button id="star" aria-pressed="true">필살기 <small>22</small></button><button id="radio" aria-pressed="false">중계 <small>70</small></button><a href="coach.html">코치 <small>24 ↗</small></a></nav>
+<main><aside><div class="stage"><span id="counter"></span><div id="role"></div><h1 id="name" aria-live="polite">도깨비 슛</h1></div>
+<div class="deck"><div class="bar"><i id="elapsed"></i></div><audio id="voice" preload="metadata" playsinline></audio>
+<div class="ctrl"><button id="prev" aria-label="이전 대사">◀</button><button id="play">▶ 듣기</button><button id="next" aria-label="다음 대사">▶</button></div>
+<div class="foot"><label><input type="checkbox" id="chain"> 이어 듣기</label><a id="file" href="#" download>음성 저장 ↓</a></div><div id="alert" role="status"></div></div></aside>
+<section><div class="top"><h2 id="heading">필살기 11종</h2><span id="section">두 가지 기합 비교</span></div><div id="list"></div><div class="note">게임에 쓰이는 한국어 합성 음성입니다. 녹음을 비교할 수 있도록 음악과 경기 효과음을 뺐습니다.</div></section></main></div>
+<script>
+const collections=[[["도깨비 슛",[["call99","첫 번째 외침"],["burst99","두 번째 외침"]]],["시간 역전",[["call100","첫 번째 외침"],["burst100","두 번째 외침"]]],["월광 반전",[["call101","첫 번째 외침"],["burst101","두 번째 외침"]]],["빙결 낙하",[["call102","첫 번째 외침"],["burst102","두 번째 외침"]]],["불사조",[["call103","첫 번째 외침"],["burst103","두 번째 외침"]]],["뇌신의 섬광",[["call104","첫 번째 외침"],["burst104","두 번째 외침"]]],["천체 붕괴",[["call105","첫 번째 외침"],["burst105","두 번째 외침"]]],["질풍참",[["call106","첫 번째 외침"],["burst106","두 번째 외침"]]],["심해 소용돌이",[["call107","첫 번째 외침"],["burst107","두 번째 외침"]]],["태양 폭발",[["call108","첫 번째 외침"],["burst108","두 번째 외침"]]],["흑룡 강림",[["call109","첫 번째 외침"],["burst109","두 번째 외침"]]]],[["강타",[["live_blast_0","강하게 꽂아 넣습니다!"],["live_blast_1","라켓에 제대로 걸렸죠!"],["live_blast_2","힘을 실었습니다!"],["live_blast_3","쭉 뻗어 갑니다!"],["live_blast_4","임팩트가 좋았어요!"],["live_blast_5","시원한 한 방입니다!"]]],["정타",[["live_clean_0","정확하게 노렸어요!"],["live_clean_1","타이밍 좋습니다!"],["live_clean_2","정타로 맞힙니다!"],["live_clean_3","바로 이 타이밍이죠!"],["live_clean_4","리듬이 좋네요!"],["live_clean_5","깔끔하게 들어갔어요!"]]],["서브",[["live_serve_0","좋은 서브입니다!"],["live_serve_1","서브가 날카롭습니다!"],["live_serve_2","제대로 넣었습니다!"],["live_serve_3","첫 공부터 강하게!"]]],["리턴",[["live_ret_0","바로 받아칩니다!"],["live_ret_1","반응이 좋네요!"],["live_ret_2","리턴이 안정적이에요!"],["live_ret_3","서비스 리턴, 좋습니다!"]]],["로브",[["live_lob_0","머리 위로 넘깁니다!"],["live_lob_1","높이 띄웠어요!"],["live_lob_2","여기서 로브!"],["live_lob_3","뒤를 봤어요!"]]],["슬라이스",[["live_cut_0","회전을 줬죠!"],["live_cut_1","낮게 깔아 줍니다!"],["live_cut_2","슬라이스로 연결!"],["live_cut_3","완급 조절이 좋네요!"]]],["드롭샷",[["live_drop_0","네트 바로 앞!"],["live_drop_1","짧게 끊었어요!"],["live_drop_2","절묘하게 떨굽니다!"],["live_drop_3","앞으로 뛰어야죠!"]]],["스매시",[["live_smash_0","점프 스매시!"],["live_smash_1","강하게 눌러 칩니다!"],["live_smash_2","아, 내리꽂습니다!"],["live_smash_3","기회죠, 스매시!"]]],["발리",[["live_volley_0","네트 앞에서 톡!"],["live_volley_1","발리로 끊습니다!"],["live_volley_2","한발 먼저 잡았어요!"],["live_volley_3","앞에서 잘랐습니다!"]]],["다이빙",[["live_dive_0","이걸 살려냅니다!"],["live_dive_1","몸을 던졌습니다!"],["live_dive_2","걷어 올립니다!"],["live_dive_3","끝까지 따라갔어요!"]]],["슬라이딩",[["live_slide_0","미끄러지면서 리턴!"],["live_slide_1","발이 정말 빠르네요!"],["live_slide_2","간신히 닿았어요!"],["live_slide_3","잡아냈어요!"]]],["라인 공략",[["live_line_0","라인을 파고듭니다!"],["live_line_1","코너를 찔렀어요!"],["live_line_2","구석 깊숙이!"],["live_line_3","날카로운 각도!"]]],["크로스",[["live_cross_0","반대쪽이죠!"],["live_cross_1","크로스로 갑니다!"],["live_cross_2","대각선을 노렸어요!"],["live_cross_3","방향을 바꿉니다!"]]],["깊은 샷",[["live_deep_0","길게 밀어냅니다!"],["live_deep_1","뒤로 물러나야죠!"],["live_deep_2","베이스라인 깊숙이!"],["live_deep_3","끝까지 뻗어 갑니다!"]]],["긴 랠리",[["live_long_0","랠리가 길어집니다!"],["live_long_1","팽팽합니다!"],["live_long_2","누가 먼저 흔들릴까요?"],["live_long_3","한 번 더 이어갑니다!"],["live_long_4","아직 안 끝났어요!"],["live_long_5","대단한 집중력이죠!"]]],["강타 수비",[["live_rescue_0","저걸 받아냅니다!"],["live_rescue_1","또 버텨냈습니다!"],["live_rescue_2","강타를 받아쳤어요!"],["live_rescue_3","수비가 대단합니다!"]]]]];
+const el=id=>document.getElementById(id);
+const audio=el('voice');let sheet=[],mode=0,selected=-1,ticker=0,token=0;
+function progress(){el('elapsed').style.transform='scaleX('+(Number.isFinite(audio.duration)&&audio.duration?audio.currentTime/audio.duration:0)+')'}
+function update(){progress();if(!audio.paused)ticker=requestAnimationFrame(update)}
+function buttons(){el('play').textContent=audio.paused?'▶ 듣기':'Ⅱ 일시 정지';sheet.forEach((s,i)=>{s.button.setAttribute('aria-current',i===selected);s.mark.textContent=i===selected&&!audio.paused?'Ⅱ':'▶'})}
+function play(){const t=++token;el('alert').textContent='';audio.play().catch(err=>{if(token===t&&err.name!=='AbortError')el('alert').textContent='재생을 다시 눌러 주세요.'})}
+function pick(i,run,follow=false){
+ selected=(i+sheet.length)%sheet.length;const x=sheet[selected];++token;audio.pause();const path='voice/'+x.id+'.mp3';
+ if(audio.getAttribute('src')!==path)audio.src=path;
+ audio.currentTime=0;progress();el('counter').textContent=String(selected+1).padStart(2,'0')+' / '+sheet.length;
+ el('role').textContent=mode?'남성 중계  ·  '+x.category:'선수  ·  '+x.caption;el('name').textContent=mode?x.caption:x.category;
+ el('file').href=path;el('file').download=x.id+'.mp3';if(location.protocol.startsWith('http'))history.replaceState(null,'','#'+x.id);
+ buttons();if(run)play();if(follow){let btn=mode?x.button:x.button.closest('.row');btn.scrollIntoView({block:'nearest'})}
+}
+function toggle(){if(audio.paused)play();else audio.pause()}
+function build(n,id){
+ mode=n;sheet=[];document.body.classList.toggle('cast',!!n);el('radio').setAttribute('aria-pressed',n===1);el('star').setAttribute('aria-pressed',n===0);
+ el('heading').textContent=n?'상황별 중계 16종':'필살기 11종';el('section').textContent=n?'장면에 맞는 한마디':'두 가지 기합 비교';
+ el('list').replaceChildren();
+ collections[n].forEach(([category,items],index)=>{
+   const line=document.createElement(n?'fieldset':'div');const lbl=document.createElement(n?'legend':'b');lbl.textContent=category;
+   const slot=document.createElement('div');slot.className='choice';
+   if(n)line.append(lbl);else {line.className='row';const no=document.createElement('span');no.className='no';no.textContent=String(index+1).padStart(2,'0');line.append(no,lbl,slot)}
+   items.forEach(([id,caption],j)=>{
+    const b=document.createElement('button'),k=sheet.length,m=document.createElement('span');m.setAttribute('aria-hidden','true');b.append(m,n?caption:(j?'B':'A'));
+    b.setAttribute('aria-label',category+' '+caption);b.id='voice-'+id;
+    b.onclick=()=>{if(k===selected&&!audio.paused)audio.pause();else pick(k,true)};
+    (n?line:slot).append(b);sheet.push({button:b,mark:m,id,category,caption})
+   });
+   el('list').append(line)
+ });
+ pick(Math.max(0,sheet.findIndex(s=>s.id===id)),false);
+}
+audio.onplay=()=>{buttons();cancelAnimationFrame(ticker);update()};audio.onpause=()=>{buttons();cancelAnimationFrame(ticker);progress()};
+audio.onended=()=>{if(el('chain').checked&&selected<sheet.length-1)pick(selected+1,true,true);else buttons()};
+audio.onerror=()=>{el('alert').textContent='연결을 확인한 뒤 다시 눌러 주세요.'};
+el('star').onclick=()=>build(0);el('radio').onclick=()=>build(1);
+el('play').onclick=toggle;el('prev').onclick=()=>pick(selected-1,true,true);el('next').onclick=()=>pick(selected+1,true,true);
+const key=location.hash.slice(1);build(key.startsWith('live_')||key==='radio'?1:0,key);
+</script></body></html>
