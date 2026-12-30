@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07142a">
+<meta name="description" content="강다은 코치와 나누는 첫 대화부터 고교 대회 첫 서브까지. 라이징 테니스의 새 목소리 8개와 3게임 경기 설정을 만나 보세요.">
+<title>첫 훈련 · 라이징 테니스</title>
+<link rel="icon" href="../promo/court-icon.png">
+<style>
+:root{color-scheme:dark;--ice:#90f4ed;--lime:#d4ff56;--even:#14294b;--grey:#abc2df}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(at 16% -12%,#184979 0,transparent 46%),#071327;color:#f6faff;font:16px/1.5 system-ui,"Malgun Gothic",sans-serif;letter-spacing:-.035em;word-break:keep-all}
+a,button{font:inherit;color:inherit;letter-spacing:inherit;text-decoration:none;touch-action:manipulation;cursor:pointer}a:hover{text-decoration:underline}button{border:0}a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offset:4px}button:hover{filter:brightness(1.12)}
+.wrap{width:min(1140px,94%);margin:auto;padding:0 10px 48px}
+header,header>a,.cap,footer{display:flex;align-items:center;gap:12px}header{min-height:86px;justify-content:space-between}header b{font:italic 950 21px/1 Arial,sans-serif;letter-spacing:-.06em}header img{width:46px;border-radius:10px}em{color:var(--ice);font-style:inherit}
+.install{font-size:15px;background:var(--lime);color:#0c2240;font-weight:850;border-radius:12px;padding:12px 18px;line-height:1.35}
+main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(332px,1fr);gap:28px}
+.cap{font-size:13px;color:var(--ice);font-weight:800;margin:12px 0 4px}.cap span{font-size:11px;letter-spacing:.07em;background:#16716f;color:#edfffb;padding:3px 9px;border-radius:5px}
+h1,h2,p{margin:0}h1{font-size:clamp(27px,4.2vw,43px);line-height:1.22;letter-spacing:-.06em}h2{font-size:21px;line-height:1.3;letter-spacing:-.044em}
+p{color:#c4d7eb;line-height:1.65;font-size:15px;margin:9px 0 18px}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:17px;box-shadow:0 15px 35px #05091442;background:#061123}
+.jumps{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 8px}.jumps button{background:#193252;color:#f3f9ff;font-size:14px;letter-spacing:-.03em;border-radius:9px;padding:9px 12px;font-weight:750}.jumps b{color:var(--ice);font-size:12px;margin-right:5px;font-variant-numeric:tabular-nums}
+.sound{align-self:start;border-radius:21px;background:linear-gradient(#193763,#0d203a);border:1px solid #31527b;padding:20px;box-shadow:0 14px 50px #0002}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:8px}small,.download{font-size:13px;font-weight:680;color:var(--ice)}
+#text{color:#eff9ff;font-size:16px;margin:15px 0 12px;min-height:5em;line-height:1.7}audio{width:100%;height:44px;display:block}
+#clips{display:grid;gap:5px;margin:16px 0 12px}.clip{display:flex;align-items:center;gap:10px;border-radius:11px;background:#0c1c36a3;color:white;text-align:left;padding:10px 12px;font-size:15px;min-height:47px;font-weight:700}
+.clip b{font-size:12px;color:#91add4;font-variant-numeric:tabular-nums}.clip .sec{font-size:12px;font-variant-numeric:tabular-nums;opacity:.8;margin-left:auto}.clip .go{font-size:13px;color:var(--ice);min-width:14px;text-align:center}
+.clip[aria-pressed=true]{background:var(--ice);color:#062042}.clip[aria-pressed=true] b,.clip[aria-pressed=true] .go{color:#084a5d}
+.detail{margin-top:25px;border-top:1px solid #325175;padding-top:22px;display:grid;align-items:center;grid-template-columns: minmax(172px,39%) 1fr;gap:20px}
+.detail a{line-height:0}.detail img{width:100%;border-radius:13px}.detail p{margin-bottom:0}
+footer{justify-content:space-between;flex-wrap:wrap;border-top:1px solid #254364;padding-top:22px;margin-top:31px;color:#a9d6fc;font-size:14px}.legal{color:#91a7c5;font-size:13px;margin-top:19px}
+@media(max-width:850px){main{grid-template-columns:1fr;gap:16px}.wrap{width:100%;max-width:680px;padding:0 16px 32px}.sound{display:contents}.story{order:1}.deck{order:2;padding:16px;border-radius:17px;background:linear-gradient(#1b3760,#102342);border:1px solid #2d4b70}.detail{grid-column:1;order:3;margin-top:0;padding-top:20px}.cap{margin-top:4px}header{min-height:72px}#text{min-height:0}footer{justify-content:flex-start;gap:13px 19px}}
+@media(min-width:851px){.story{grid-row:1;grid-column:1}.sound{grid-row:1/3;grid-column:2}.detail{grid-row:2;grid-column:1;margin-top:0;align-self:start}main{grid-template-rows:auto 1fr}}
+@media(max-width:530px){header img{width:34px}header>a{gap:8px}header b{font-size:17px}.install{font-size:13px;padding:10px 12px}p{margin-bottom:14px;font-size:14px}.detail{grid-template-columns:1fr;gap:12px}.detail div{grid-row:1}.jumps{display:grid;grid-template-columns:1fr 1fr;margin:9px 0 0}.jumps button{font-size:13px;padding:9px 5px}.clip{font-size:14px}h2{font-size:19px}#text{font-size:15px}footer{font-size:13px}}
+</style>
+</head>
+<body><div class="wrap">
+<header><a href="../?v=25"><img src="../promo/court-icon.png" alt=""><b>RISING <em>TENNIS</em></b></a><a href="../android/?v=25" class="install">APK 다운로드 ↓</a></header>
+<main>
+<section class="story">
+<div class="cap"><span>PREVIEW 25</span> 고교 시즌 · 첫 훈련</div>
+<h1>강다은 코치와 첫 서브</h1>
+<p>첫 대진표를 받아 든 순간부터 서브를 넣는 법까지, 게임에서 직접 녹화한 장면이에요.</p>
+<video id="film" poster="welcome.jpg" src="first-match.mp4" playsinline controls preload="metadata" aria-label="첫 대화에서 서브 안내까지 게임 녹화"></video>
+<div class="jumps"><button data-time="0"><b>00:00</b>첫 인사</button><button data-time="11.1"><b>00:11</b>코치 답변</button><button data-time="17.55"><b>00:18</b>대회 소개</button><button data-time="31"><b>00:31</b>첫 서브</button></div>
+</section>
+<section class="sound"><div class="deck">
+<div class="flex"><h2>코치의 목소리</h2><small id="count">01 / 08</small></div>
+<p id="text" aria-live="polite"></p>
+<audio id="player" src="welcome.mp3" preload="metadata" controls aria-label="코치 음성 재생"></audio>
+<div id="clips"></div>
+<div class="flex"><a class="download" id="download" href="welcome.mp3" download>이 음성 저장 ↓</a><a class="download" href="../coach.html?v=25">대회별 코치 대사 24편 →</a></div>
+</div></section>
+<section class="detail"><a href="setup.png"><img src="setup.png" width="1280" height="720" style="height:auto" alt="플레이 설정에서 첫 번째 1세트 3게임이 추천으로 선택된 모습"></a>
+<div><h2>빠르게, 1세트 3게임</h2><p>2대2에서는 7점 타이브레이크로 승부를 가려요. 1세트 6게임과 3세트 6게임도 설정에서 선택할 수 있어요. 진행 중인 경기는 기존 규칙으로 이어집니다.</p></div></section>
+</main>
+<footer><a href="../?v=25">영상 모아보기</a><a href="../voices.html?v=25">필살기와 중계 듣기</a><a href="first-match.mp4" download>첫 훈련 영상 저장 ↓</a><a href="../android/?v=25">안드로이드 설치</a></footer>
+<div class="legal">라이징 테니스 · 선수 키우기 PvP　|　전체이용가 · 확률형 아이템 포함　<a href="../../#odds">구성 및 확률표</a></div>
+</div><script>
+const data=[{"id":"welcome","title":"첫 훈련 · 코치의 첫 인사","src":"welcome.mp3","duration":10.77,"line":"어, 이쪽이야! 잠깐만, 이거 봐. 우리 첫 대회 대진표 나왔어! 고교 대회 세 번 우승하면 국내 투어거든. 근데 넌, 언제가 제일 신나?"},{"id":"attack","title":"공격수를 고르면","src":"attack.mp3","duration":5.45,"line":"아, 그럴 줄 알았어! 그럼 서브부터 시원하게 넣어 볼까?"},{"id":"defend","title":"수비수를 고르면","src":"defend.mp3","duration":5.881,"line":"끝까지 따라붙겠다? 좋아! 발부터 가볍게 풀자."},{"id":"ready","title":"첫 서브 · 공 띄우기","src":"ready.mp3","duration":1.947,"line":"자, 공부터 띄워 볼까?"},{"id":"hit","title":"첫 타격 · 칭찬","src":"hit.mp3","duration":2.498,"line":"그렇지! 방금 그 느낌이야."},{"id":"reset_point","title":"연습 중 다시 도전","src":"reset_point.mp3","duration":3.699,"line":"괜찮아. 어깨에 힘만 살짝 빼고, 다시 해 보자!"},{"id":"rival","title":"시온과 복식 연습","src":"rival.mp3","duration":11.119,"line":"아, 맞다. 시온이가 너랑 복식 한 번 뛰어 보고 싶대! 둘이 발리 좀 맞춰 볼래? 아님 오늘은 나랑 서브 연습 더 할까?"},{"id":"final","title":"시즌을 마치며","src":"final.mp3","duration":11.638,"line":"너 처음 여기 왔을 때 기억나? 이젠 널 보고 테니스 시작했다는 애들이 있더라. 참 대견하다, 우리 제자. 자, 다음 시즌엔 뭘 해 볼까?"}]
+const $=k=>document.getElementById(k), film=$("film"), audio=$("player")
+let current=0
+function state(){
+ document.querySelectorAll('.clip').forEach((b,i)=>{
+  b.setAttribute("aria-pressed",i===current?"true":"false")
+  b.querySelector(".go").textContent=i===current&&!audio.paused?"Ⅱ":"▶"
+ })
+}
+function pick(i,play=true){
+ if(play)film.pause()
+ if(i!==current){audio.src=data[i].src;current=i}
+ const x=data[i]
+ $("download").href=x.src
+ $("text").textContent=x.line
+ $("count").textContent=String(i+1).padStart(2,"0")+" / 08"
+ audio.setAttribute("aria-label",x.title)
+ if(play){
+   if(audio.paused){if(audio.ended)audio.currentTime=0;audio.play().catch(()=>state())}else audio.pause()
+   history.replaceState(null,"","#"+x.id)
+ }
+ state()
+}
+data.forEach((x,i)=>{
+ const btn=document.createElement("button")
+ btn.className="clip";btn.type="button"
+ btn.innerHTML='<b>'+String(i+1).padStart(2,"0")+'</b><span>'+x.title+'</span><span class="sec">'+x.duration.toFixed(1)+'초</span><span aria-hidden="true" class="go">▶</span>'
+ btn.onclick=()=>pick(i);$("clips").appendChild(btn)
+})
+film.onplay=()=>audio.pause()
+audio.onplay=()=>{film.pause();state()}
+audio.onpause=state;audio.onended=state
+document.querySelectorAll("[data-time]").forEach(b=>b.onclick=()=>{audio.pause();film.currentTime=Number(b.dataset.time);film.play().catch(()=>{})})
+pick(Math.max(0,data.findIndex(x=>x.id===location.hash.slice(1))),false)
+</script></body></html>

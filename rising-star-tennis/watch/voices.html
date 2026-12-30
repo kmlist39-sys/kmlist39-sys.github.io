@@ -29,8 +29,8 @@ legend{padding:0 0 10px;font-size:15px;font-weight:800;color:#8ce5f2}#list field
 nav{margin-bottom:11px;gap:1px;padding:4px}nav>*{min-height:40px;font-size:14px;gap:5px}nav small{font-size:12px}.stage{min-height:124px;padding:64px 14px 5px;background-position:center 46%}#counter{left:auto;right:11px;top:10px;font-size:12px;padding:5px 8px}h1{margin-top:3px;font-size:23px}.deck{padding:0 14px 13px}.bar{margin:5px 0 10px}.ctrl button{height:43px;min-width:44px}.foot{margin-top:11px;font-size:13px}.note{display:none}.top{padding-top:18px}.top h2{font-size:18px}.row{gap:8px;min-height:59px;padding:7px 10px}.row>b{font-size:15px}#list button{min-width:49px;padding:6px 9px}#list fieldset button{font-size:14px;min-height:50px;padding:9px;gap:5px}#list fieldset button,.row{scroll-margin-top:265px}}
 @media(max-height:560px){aside{position:relative;top:0}}@media(max-width:351px){nav small{display:none}.wrap{padding-inline:9px}.row>b{font-size:14px}.choice{gap:4px}#list button{min-width:44px}header{gap:7px}header b{font-size:15px}}
 </style></head><body><div class="wrap">
-<header><img src="promo/court-icon.png" alt=""><b>RISING <em>TENNIS</em></b><a href="./?v=24e">영상 모아보기 →</a></header>
-<nav aria-label="성우 선택"><button id="star" aria-pressed="true">필살기 <small>22</small></button><button id="radio" aria-pressed="false">중계 <small>70</small></button><a href="coach.html">코치 <small>24 ↗</small></a></nav>
+<header><img src="promo/court-icon.png" alt=""><b>RISING <em>TENNIS</em></b><a href="./?v=25">영상 모아보기 →</a></header>
+<nav aria-label="성우 선택"><button id="star" aria-pressed="true">필살기 <small>22</small></button><button id="radio" aria-pressed="false">중계 <small>70</small></button><a href="first/?v=25">첫 훈련 <small>8 ↗</small></a></nav><div style="display:flex;gap:14px;justify-content:space-between;margin:0 4px 17px;font-size:14px;font-weight:700"><a style="color:#beff55" href="first/?v=25">강다은 코치의 첫 인사 →</a><a style="color:#88e8f8" href="coach.html?v=25">대회 코치 24편 →</a></div>
 <main><aside><div class="stage"><span id="counter"></span><div id="role"></div><h1 id="name" aria-live="polite">도깨비 슛</h1></div>
 <div class="deck"><div class="bar"><i id="elapsed"></i></div><audio id="voice" preload="metadata" playsinline></audio>
 <div class="ctrl"><button id="prev" aria-label="이전 대사">◀</button><button id="play">▶ 듣기</button><button id="next" aria-label="다음 대사">▶</button></div>
@@ -52,7 +52,7 @@ function pick(i,run,follow=false){
  const live={call99:'A',burst99:'B',live_serve_3:'Serve',live_smash_3:'Smash',live_serve_0:'Serve2',live_clean_0:'Line'}[x.id];
  el('watch').textContent=live?'실전 듣기 ↗':mode?'중계 영상 ↗':'시타 보기 ↗';
  el('watch').hidden=false;
- el('watch').href=live?'./?v=24e#Live-'+live:mode?'./?v=24e#Live':'./?v=24e#shot-'+x.id.replace(/\D/g,'');
+ el('watch').href=live?'./?v=25#Live-'+live:mode?'./?v=25#Live':'./?v=25#shot-'+x.id.replace(/\D/g,'');
  el('file').href=path;el('file').download=x.id+'.mp3';if(location.protocol.startsWith('http'))history.replaceState(null,'','#'+x.id);
  buttons();if(run)play();if(follow){let btn=mode?x.button:x.button.closest('.row');btn.scrollIntoView({block:'nearest'})}
 }
