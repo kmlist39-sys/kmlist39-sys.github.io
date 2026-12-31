@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#07142b">
 <title>스토리 하며 매치 대기 · 라이징 테니스</title>
-<meta name="description" content="라이징 테니스 1.0.6의 첫 튜토리얼, 가이드 중 매치 대기 보류, 스토리 경기 복귀를 세 편의 게임 영상으로 확인하세요.">
+<meta name="description" content="라이징 테니스 1.0.7에서 온라인 대전 후 다시 대기하는 방법과, 첫 가이드 중에는 매칭이 멈추는 모습을 확인하세요.">
 <meta property="og:title" content="라이징 테니스 · 첫 가이드와 매치 대기">
 <meta property="og:description" content="처음 대기창이 뜨는 시점부터 온라인 대전 후 스토리 복귀까지 게임 화면으로 확인하세요.">
 <meta property="og:image" content="https://kmlist39-sys.github.io/rising-star-tennis/watch/queue/cover.jpg">
@@ -36,7 +36,7 @@ video{width:100%;aspect-ratio:16/9;display:block;object-fit:contain;background:#
 p{margin:8px 0 0;font-size:15px;line-height:1.65;color:#d9e4f7;letter-spacing:-.02em}
 aside{display:grid;gap:6px}
 aside h2{font-size:16px;margin:3px 0 10px;color:var(--dim);font-weight:700}
-aside button{font:inherit;font-size:15px;font-weight:700;text-align:left;gap:14px;background:#112342;color:#dce9ff;border:1px solid transparent;border-radius:11px;min-height:50px;width:100%;cursor:pointer;padding:10px 14px}
+aside button{font:inherit;font-size:15px;font-weight:700;text-align:left;gap:14px;background:#112342;color:#dce9ff;border:1px solid transparent;border-radius:11px;min-height:48px;width:100%;cursor:pointer;padding:10px 14px}
 aside span{font:700 13px/1.2 monospace;letter-spacing:-.45px;color:#9ab2d2}
 button:hover,a:hover{filter:brightness(1.12)}
 button[aria-current=true]{color:var(--mint);background:#113948;border-color:#43cbbd}
@@ -63,17 +63,17 @@ header img{width:33px;height:33px;margin-right:9px}header strong{font-size:16px}
 p{font-size:14px;margin-top:5px}.caption small{font-size:11px}footer{margin-top:15px;font-size:12px}.label{font-size:10px}
 .player{border-radius:12px}}
 @media(max-width:390px){aside button{gap:6px;padding:9px 7px;font-size:13px}aside span{font-size:12px}.save{font-size:12px;padding:7px 9px}}
-@media(max-height:550px) and (orientation:landscape){main{padding-top:0}header,.title{display:none}.stage{grid-template-columns:minmax(0,1fr) 182px;gap:10px}aside{grid-template-columns:1fr;gap:3px}aside button{min-height:36px;padding:7px 10px;font-size:13px}}
+@media(max-height:550px) and (orientation:landscape){main{padding-top:0}header,.title{display:none}.stage{grid-template-columns:minmax(0,1fr) 182px;gap:10px}aside{grid-template-columns:1fr;gap:3px}aside button{min-height:34px;padding:5px 6px;font-size:12px;gap:7px}aside span{font-size:12px}}
 </style>
 </head>
 <body>
 <main>
 <header><a href="../"><img src="../../icon.png" width="40" height="40" alt=""><strong>RISING TENNIS</strong></a><a class="pill" href="https://play.google.com/store/apps/details?id=studio.risingstar.tennis">Google Play ↗</a></header>
-<div class="title"><div><div class="label">PVP &nbsp; / &nbsp; PLAY GUIDE</div><h1>스토리 하며 매치 대기</h1></div><a class="save" href="rally.mp4" download="RisingTennis-Queue.mp4">영상 저장 ↓</a></div>
+<div class="title"><div><div class="label">PVP &nbsp; / &nbsp; 1.0.7</div><h1>스토리 하며 매치 대기</h1></div><a class="save" href="rally.mp4?v=107" download="RisingTennis-Queue.mp4">영상 저장 ↓</a></div>
 <div class="stage">
 <div class="player">
-<video id="film" controls playsinline muted preload="none" poster="cover.jpg" aria-label="온라인 자동 매치 대기와 스토리 복귀 시연" src="rally.mp4">영상이 열리지 않으면 <a href="rally.mp4">MP4를 보세요.</a></video>
-<div class="caption"><div class="row"><b id="current">매치 대기 시작</b><small id="clock">00:00 / 00:23</small></div><p id="detail">매치 대기를 선택하면 스토리를 진행하면서 온라인 상대를 찾습니다.</p></div>
+<video id="film" controls playsinline muted preload="none" poster="cover.jpg" aria-label="온라인 자동 매치 대기와 스토리 복귀 시연" src="rally.mp4?v=107">영상이 열리지 않으면 <a href="rally.mp4?v=107">MP4를 보세요.</a></video>
+<div class="caption"><div class="row"><b id="current">매치 대기 시작</b><small id="clock">00:00 / 00:27</small></div><p id="detail">매치 대기를 선택하면 스토리를 진행하면서 온라인 상대를 찾습니다.</p></div>
 </div>
 <aside aria-label="영상 구간"><h2>장면 바로 보기</h2>
 <button data-start="0" aria-current="true" data-text="매치 대기를 선택하면 스토리를 진행하면서 온라인 상대를 찾습니다."><span>00:00</span>매치 대기 시작</button>
@@ -81,17 +81,18 @@ p{font-size:14px;margin-top:5px}.caption small{font-size:11px}footer{margin-top:
 <button data-start="5.23" data-text="매니저와 대화하는 동안에도 오른쪽 위에서 대기 시간을 볼 수 있습니다."><span>00:05</span>스토리 대화</button>
 <button data-start="8.52" data-text="서브를 넣고 랠리를 이어 가는 동안에도 코트 위쪽의 표시가 계속 돌아갑니다."><span>00:08</span>경기 중 대기</button>
 <button data-start="12.4" data-text="진행하던 경기가 멈춥니다. 대전 전에 상대 선수와 전적을 4초 동안 확인하세요."><span>00:12</span>상대와 매칭</button>
-<button data-start="16.42" data-text="대전이 끝나면 원래 경기로 돌아가거나, 돌아가면서 다음 상대를 찾을 수 있습니다."><span>00:16</span>대전 결과</button>
-<button data-start="19.42" data-text="계속하기를 누르면 멈춘 스토리 경기의 점수와 공 위치가 그대로 이어집니다."><span>00:19</span>경기 이어하기</button>
-<button data-start="21.45" data-text="15대0으로 앞선 서아의 코트로 상대의 리턴이 날아옵니다."><span>00:21</span>랠리 재개</button>
+<button data-start="16.5" data-text="결과 화면에서 ‘이어하기’를 누르세요. ‘대기하며 복귀’를 고르면 한 번에 대기를 선택할 수 있습니다."><span>00:16</span>대전 결과</button>
+<button data-start="19.55" data-text="‘대기하며 이어하기’와 ‘대기 없이 이어하기’ 중에서 고르세요. ×로 닫으면 결과 화면에 머뭅니다."><span>00:19</span>다시 대기할지 선택</button>
+<button data-start="23.05" data-text="대기를 골라도 일시 정지 중에는 상대를 찾지 않습니다. ‘계속하기’를 누르면 경기가 이어집니다."><span>00:23</span>경기 이어하기</button>
+<button data-start="25.45" data-text="15–0에서 랠리를 계속하며 다음 상대를 찾습니다. 오른쪽 위 ×로 대기만 취소할 수 있습니다."><span>00:25</span>대기와 랠리 재개</button>
 </aside>
 </div>
 <nav class="films" aria-label="시연 영상 선택">
 <a href="?demo=guide" data-clip="guide"><img src="lesson.jpg" alt=""><span>첫 튜토리얼<small>8초</small></span></a>
 <a href="?demo=duo" data-clip="duo"><img src="peer.jpg" alt=""><span>두 화면 비교<small>17초</small></span></a>
-<a href="./" data-clip="queue" aria-current="page"><img src="cover.jpg" alt=""><span>스토리 대기<small>23초</small></span></a>
+<a href="./" data-clip="queue" aria-current="page"><img src="cover.jpg" alt=""><span>스토리 대기<small>27초</small></span></a>
 </nav>
-<footer><div id="note">테스트 선수로 촬영 · 온라인 경기 생략 · 무음</div><div class="legal"><img src="../promo/all.jpg" alt="전체이용가">확률형 아이템 포함 <a href="../../#odds">구성 및 확률표</a></div></footer>
+<footer><div id="note">1.0.7 게임 화면 · 테스트 선수로 대기와 복귀 시연 · 대전 장면 생략 · 무음</div><div class="legal"><img src="../promo/all.jpg" alt="전체이용가">확률형 아이템 포함 <a href="../../#odds">구성 및 확률표</a></div></footer>
 </main>
 <script>
 const v=document.getElementById('film'),demo=new URLSearchParams(location.search).get('demo'),guide=demo==='guide',duo=demo==='duo';
@@ -99,7 +100,14 @@ for(const link of document.querySelectorAll('[data-clip]')){
  if(link.dataset.clip===(guide||duo?demo:'queue'))link.setAttribute('aria-current','page');
  else link.removeAttribute('aria-current');
 }
-if(guide){
+if(demo==='return'){
+ document.title='온라인 대전 후 이어하기 · 라이징 테니스';
+ document.querySelector('h1').textContent='대전 후 다시 대기';
+ v.poster='resume.jpg';
+ v.setAttribute('aria-label','대전 결과에서 다시 대기할지 고르고 스토리 경기를 이어가는 장면');
+ v.addEventListener('loadedmetadata',()=>{if(v.currentTime<.5)v.currentTime=19.55;sync()},{once:true});
+ v.src='rally.mp4?v=107#t=19.55';
+}else if(guide){
  document.title='첫 가이드와 대기 안내 · 라이징 테니스';
  document.querySelector('h1').textContent='첫 가이드와 대기 안내';
  document.querySelector('.label').textContent='FIRST GUIDE　/　1.0.6';
@@ -133,7 +141,7 @@ const buttons=Array.from(document.querySelectorAll('button[data-start]')),curren
 const fmt=t=>'00:'+String(Math.floor(t)).padStart(2,'0');
 let selected=-1;
 function sync(){
- const t=v.currentTime||0;
+ const t=(demo==='return'&&v.readyState===0)?19.55:(v.currentTime||0);
  const n=buttons.reduce((i,b,j)=>Number(b.dataset.start)<=t+.005?j:i,0);
  if(selected!==n){
   selected=n;
@@ -141,7 +149,7 @@ function sync(){
   current.textContent=buttons[n].lastChild.textContent;
   detail.textContent=buttons[n].dataset.text;
  }
- clock.textContent=fmt(t)+(guide?' / 00:08':duo?' / 00:17':' / 00:23');
+ clock.textContent=fmt(t)+(guide?' / 00:08':duo?' / 00:17':' / 00:27');
 }
 for(const b of buttons)b.addEventListener('click',()=>{v.currentTime=Number(b.dataset.start);v.play().catch(()=>{});sync()});
 for(const event of ['timeupdate','loadedmetadata','seeked','ended'])v.addEventListener(event,sync);
