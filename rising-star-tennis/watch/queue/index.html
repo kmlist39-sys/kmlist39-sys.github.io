@@ -45,6 +45,9 @@ footer{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);color:v
 .legal{display:flex;align-items:center;gap:10px}
 .legal img{width:25px;height:29px;object-fit:contain}
 .legal a{text-decoration:underline;text-underline-offset:4px}
+.swap{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:16px 0 0;color:#e1eefe;background:#122748;border:1px solid #335171;border-radius:12px;padding:15px 18px;font-size:15px;font-weight:700;letter-spacing:-.02em}
+.swap em{font-style:normal;font-weight:800;color:var(--mint);white-space:nowrap;font-size:14px}
+@media(max-width:550px){.swap{font-size:13px;padding:12px;gap:8px}.swap em{font-size:12px}}
 @media(max-width:860px){
 .stage{grid-template-columns:1fr;gap:15px}
 aside{grid-template-columns:1fr 1fr;gap:7px}
@@ -63,7 +66,7 @@ p{font-size:14px;margin-top:5px}.caption small{font-size:11px}footer{margin-top:
 <div class="title"><div><div class="label">PVP &nbsp; / &nbsp; PLAY GUIDE</div><h1>스토리 하며 매치 대기</h1></div><a class="save" href="rally.mp4" download="RisingTennis-Queue.mp4">영상 저장 ↓</a></div>
 <div class="stage">
 <div class="player">
-<video id="film" controls playsinline muted preload="metadata" poster="cover.jpg" aria-label="온라인 자동 매치 대기와 스토리 복귀 시연" src="rally.mp4">영상이 열리지 않으면 <a href="rally.mp4">MP4를 보세요.</a></video>
+<video id="film" controls playsinline muted preload="none" poster="cover.jpg" aria-label="온라인 자동 매치 대기와 스토리 복귀 시연" src="rally.mp4">영상이 열리지 않으면 <a href="rally.mp4">MP4를 보세요.</a></video>
 <div class="caption"><div class="row"><b id="current">매치 대기 시작</b><small id="clock">00:00 / 00:23</small></div><p id="detail">매치 대기를 선택하면 스토리를 진행하면서 온라인 상대를 찾습니다.</p></div>
 </div>
 <aside aria-label="영상 구간"><h2>장면 바로 보기</h2>
@@ -74,13 +77,30 @@ p{font-size:14px;margin-top:5px}.caption small{font-size:11px}footer{margin-top:
 <button data-start="12.4" data-text="진행하던 경기가 멈춥니다. 대전 전에 상대 선수와 전적을 4초 동안 확인하세요."><span>00:12</span>상대와 매칭</button>
 <button data-start="16.42" data-text="대전이 끝나면 원래 경기로 돌아가거나, 돌아가면서 다음 상대를 찾을 수 있습니다."><span>00:16</span>대전 결과</button>
 <button data-start="19.42" data-text="계속하기를 누르면 멈춘 스토리 경기의 점수와 공 위치가 그대로 이어집니다."><span>00:19</span>경기 이어하기</button>
-<button data-start="21.45" data-text="서아가 15대0으로 앞서던 포인트에서 상대의 리턴을 다시 받습니다."><span>00:21</span>랠리 재개</button>
+<button data-start="21.45" data-text="15대0으로 앞선 서아의 코트로 상대의 리턴이 날아옵니다."><span>00:21</span>랠리 재개</button>
 </aside>
 </div>
-<footer><div>게임 화면 시연 · 테스트 선수 사용 · 온라인 경기 본편 생략 · 무음</div><div class="legal"><img src="../promo/all.jpg" alt="전체이용가">확률형 아이템 포함 <a href="../../#odds">구성 및 확률표</a></div></footer>
+<a class="swap" href="?demo=guide"><span>첫 튜토리얼에서는 언제 대기창이 뜰까요?</span><em>8초 영상 보기 →</em></a>
+<footer><div id="note">테스트 선수로 촬영 · 온라인 경기 생략 · 무음</div><div class="legal"><img src="../promo/all.jpg" alt="전체이용가">확률형 아이템 포함 <a href="../../#odds">구성 및 확률표</a></div></footer>
 </main>
 <script>
-const v=document.getElementById('film'),buttons=Array.from(document.querySelectorAll('button[data-start]')),current=document.getElementById('current'),detail=document.getElementById('detail'),clock=document.getElementById('clock');
+const v=document.getElementById('film'),guide=new URLSearchParams(location.search).get('demo')==='guide';
+if(guide){
+ document.title='첫 가이드와 대기 안내 · 라이징 테니스';
+ document.querySelector('h1').textContent='첫 가이드와 대기 안내';
+ document.querySelector('.label').textContent='FIRST GUIDE　/　1.0.6';
+ document.getElementById('note').textContent='가이드 건너뛰기와 메뉴 복귀 시연 · 무음';
+ const save=document.querySelector('.save'),other=document.querySelector('.swap');
+ save.href='guide.mp4';save.download='RisingTennis-Guide.mp4';
+ other.href='./';other.firstElementChild.textContent='스토리를 하면서 상대를 찾는 모습도 보세요.';other.lastElementChild.textContent='23초 영상 보기 →';
+ v.poster='lesson.jpg';v.src='guide.mp4';v.setAttribute('aria-label','첫 코치 대화와 서브 안내를 거쳐 홈에서 매치 대기를 묻는 과정');
+ document.querySelector('aside').innerHTML=`<h2>장면 바로 보기</h2>
+ <button data-start="0" data-text="처음 강다은 코치를 만났을 때는 매치 대기를 묻지 않습니다."><span>00:00</span>첫 코치 대화</button>
+ <button data-start="2.15" data-text="첫 경기 전에는 경기 시작 버튼을 따라가면 됩니다."><span>00:02</span>첫 경기 준비</button>
+ <button data-start="3.85" data-text="서브와 리턴을 배우는 동안 대기창이 뜨지 않습니다. 대기 표시도 보이지 않습니다."><span>00:03</span>토스 연습</button>
+ <button data-start="6.64" data-text="가이드를 끝내거나 건너뛴 뒤 메뉴로 돌아왔을 때 묻습니다. 매치 대기 시작을 눌러야 상대를 찾습니다."><span>00:06</span>메뉴로 복귀</button>`;
+}
+const buttons=Array.from(document.querySelectorAll('button[data-start]')),current=document.getElementById('current'),detail=document.getElementById('detail'),clock=document.getElementById('clock');
 const fmt=t=>'00:'+String(Math.floor(t)).padStart(2,'0');
 let selected=-1;
 function sync(){
@@ -92,11 +112,11 @@ function sync(){
   current.textContent=buttons[n].lastChild.textContent;
   detail.textContent=buttons[n].dataset.text;
  }
- clock.textContent=fmt(t)+' / 00:23';
+ clock.textContent=fmt(t)+(guide?' / 00:08':' / 00:23');
 }
 for(const b of buttons)b.addEventListener('click',()=>{v.currentTime=Number(b.dataset.start);v.play().catch(()=>{});sync()});
 for(const event of ['timeupdate','loadedmetadata','seeked','ended'])v.addEventListener(event,sync);
 sync();
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!(navigator.connection&&navigator.connection.saveData))v.play().catch(()=>{});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!(navigator.connection&&navigator.connection.saveData)){v.preload='metadata';v.play().catch(()=>{})}
 </script>
 </body></html>
