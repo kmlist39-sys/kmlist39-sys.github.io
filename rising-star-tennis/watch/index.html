@@ -53,11 +53,14 @@ nav h2{display:flex;align-items:center;justify-content:space-between}
 
 @media(max-width:645px){.trial #chapters{grid-template-columns:repeat(2,minmax(0,1fr))}.trial #chapters button{padding:7px;gap:6px}.trial #chapters button time{font-size:11px}#demo>*{padding:11px 9px;font-size:13px}.links{gap:6px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.links>a,.links>button{text-align:center;padding:11px 3px;font-size:13px}}
 @media(max-width:351px){.trial #chapters button time{display:none}.edition{display:none}.links>a,.links>button{font-size:12px}}
+#open.websave{background:#152945;color:#dbebff;border-color:#3c5072}
+@media(max-width:480px){.actions{width:100%;display:grid;grid-template-columns:1fr auto auto;gap:6px}.actions>*{min-width:0;font-size:12px;justify-content:center;padding:11px 8px}.actions select{max-width:124px}#open:not(.websave){grid-column:span 2}}
+@media(max-width:350px){.actions>*{padding-inline:6px;font-size:11px}}
 </style></head>
 <body><div class="page">
 <header><img src="promo/court-icon.png" alt=""><div><div class="wordmark">RISING <span>TENNIS</span></div><div class="sub">라이징 테니스 : 선수키우기 pvp</div></div><div class="edition" aria-label="미리보기 버전">1.0.2 &nbsp; / &nbsp; 25</div></header><div class="links"><a href="android/?v=25" style="color:#fff;background:#2557b8">프리뷰 25 다운로드</a><button type="button" id="toLive" style="color:#f5f9ff;background:#2655c6" onclick="selectClip(7,true)">실전 중계 보기</button><a href="first/?v=25" style="color:#0c2342;background:#c7fc56">첫 훈련 · 새 코치 음성</a><button type="button" style="color:#0a2435;background:#7bf4dd" onclick="selectClip(6,true)">마구 11종</button></div>
 <main><section><div id="stage" class="frame"><video id="mainvideo" preload="none" controls playsinline poster="promo/RisingTennis-PvP-30s-opening.jpg" ></video></div>
-<div class="info"><div><span id="kind" class="tag"></span><h1 id="title" aria-live="polite">이걸 살려?!</h1></div><div class="actions"><select id="subs" aria-label="자막 선택"><option value="">자막 끄기</option><option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option></select><a id="open" download href="RisingTennis-PvP-30s.mp4?v=25r">영상 저장 ↓</a></div></div><p id="desc"></p><div id="demo" hidden><button id="whole">▶ 전체 보기</button><button id="once">▶ 한 구만</button><a id="listen" href="voices.html?v=25">성우 비교 ↗</a></div><div id="chapters" aria-label="장면 선택"></div>
+<div class="info"><div><span id="kind" class="tag"></span><h1 id="title" aria-live="polite">이걸 살려?!</h1></div><div class="actions"><select id="subs" aria-label="자막 선택"><option value="">자막 끄기</option><option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option></select><a id="open" download href="RisingTennis-PvP-30s.mp4?v=25r">720p 저장</a><a id="original" href="originals/#pvp">원본 1080p ↓</a></div></div><p id="desc"></p><div id="demo" hidden><button id="whole">▶ 전체 보기</button><button id="once">▶ 한 구만</button><a id="listen" href="voices.html?v=25">성우 비교 ↗</a></div><div id="chapters" aria-label="장면 선택"></div>
 <div class="extra" id="more"><a href="https://www.youtube.com/watch?v=ckBwrznxlN8" target="_blank" rel="noopener noreferrer">YouTube에서 보기</a><a href="RisingTennis-Captions-25.zip" download>영상 3편 자막 받기</a><a style="color:#d4ff63" href="android/?v=25">안드로이드 프리뷰 25 설치</a><a style="color:#d4ff63" href="first/?v=25">첫 훈련 영상과 코치 음성</a><a href="voices.html?v=25">필살기 · 중계 듣기</a><a href="voices.html?v=25#live_serve_3">첫 서브 중계</a><a href="voices.html?v=25#call99">도깨비 슛 비교</a><a href="voices.html?v=25#live_blast_0">경기 중계 70개</a><a href="coach.html?v=25">코치 24편</a><a href="promo/Uniform.jpg">교복 옆모습 확대</a><a href="../">게임 지원</a></div>
 </section><nav><h2>영상 모음 <span id="num"></span></h2><div id="picks"></div></nav></main></div>
 <script>
@@ -139,7 +142,11 @@ function selectClip(i,play=false){
  $('title').textContent=x.heading;$('kind').textContent=x.spec+'  ·  '+mmss(Math.round(x.seconds));
  $('num').textContent=(i+1)+' / '+clips.length;
  $('desc').textContent=x.note;$('open').href=x.src;$('open').download=x.src.split('?')[0];
- cc.hidden=!x.subs;captions();
+ const master={'PvP-30s':'pvp','Play-30s':'play','Shorts-20s':'shorts'}[x.id];
+ $('original').hidden=!master;
+ if(master)$('original').href='originals/#'+master;
+ $('open').classList.toggle('websave',!!master);$('open').textContent=master?'720p 저장':'영상 저장 ↓';
+  cc.hidden=!x.subs;captions();
  $('chapters').replaceChildren(...x.at.map(([at,title,id,rack],j)=>{
   const b=document.createElement('button'); const tc=document.createElement('time');tc.textContent=mmss(at);
   if(id){

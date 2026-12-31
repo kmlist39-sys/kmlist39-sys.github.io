@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#091127">
+<title>광고 영상 원본 · 라이징 테니스 : 선수키우기 pvp</title>
+<meta name="description" content="라이징 테니스의 가로 광고, 세로 쇼츠, Google Play 영상과 한국어·영어·일본어 자막을 받으세요.">
+<link rel="icon" href="../promo/court-icon.png">
+<style>
+:root{color-scheme:dark;--hi:#d0ff43;--bg:#070e1f;--sub:#b6c8e2;--border:#314461}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 93% 4%,#18396a88,transparent 52%),linear-gradient(149deg,#0c1b36,var(--bg) 62%);font:16px/1.55 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;color:#f7faff}
+button,a{color:inherit;text-decoration:none;font:inherit;cursor:pointer;touch-action:manipulation}
+button{border:0;padding:0;background:none}
+button:focus-visible,a:focus-visible,video:focus-visible,summary:focus-visible{outline:3px solid #56edfc;outline-offset:4px}
+button:disabled{cursor:default;opacity:.63}
+[hidden]{display:none!important}
+.wrap{width:min(1190px,92%);margin:auto;padding-block:clamp(18px,3.8vh,52px) 36px}
+header,.brand,.sub,a.file,.stats,footer,.help,.links{display:flex;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:18px;gap:12px}
+.brand{gap:13px;font-weight:850;letter-spacing:-.04em;font-size:clamp(15px,2.12vw,23px)}
+.brand img{width:46px;aspect-ratio:1;border-radius:12px}
+.back{font-size:14px;font-weight:700;color:#c7dbf7;white-space:nowrap}
+.back:hover,.links a:hover,.help a:hover{text-decoration:underline;color:white}
+h1{font-size:clamp(32px,4.3vw,62px);letter-spacing:-.057em;line-height:1.15;margin:0}
+.sub{gap:10px;flex-wrap:wrap;justify-content:space-between;margin-block:clamp(25px,6vh,70px) 26px}
+.hint{color:var(--hi);font:bold italic 17px Arial,sans-serif;letter-spacing:.04em;border-right:5px solid var(--hi);padding:.3em 17px .3em 0;transform:skew(-5deg)}
+main{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(365px,1fr);column-gap:clamp(22px,3vw,44px);align-items:start}
+.preview{grid-area:1 / 1 / span 3 / 2;min-width:0;width:100%;align-self:start}
+.screen{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:16/9;overflow:hidden;background:#020610;border-radius:20px;border:1px solid #3e5273;box-shadow:0 16px 45px #0004}
+.screen:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse,#17385a,#071025);display:none}
+.screen.vertical:before{display:block;inset:-24px;background:linear-gradient(100deg,#081434c9,#123e63a6),url(../promo/RisingTennis-Shorts-20s-opening.jpg) center 35%/cover;filter:blur(17px)}
+video{position:absolute;width:100%;height:100%;display:block;object-fit:contain}
+.vertical video{width:auto;max-width:100%}
+.vertical{aspect-ratio:1.53}
+.stats{margin-top:14px;gap:9px;font-variant-numeric:tabular-nums;font-weight:650;font-size:14px;color:#cce1ff;flex-wrap:wrap}
+.stats span+span::before{content:'·';color:#637caa;margin-right:9px}
+.controls,.details{grid-column:2}
+.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:5px;background:#071124;border:1px solid var(--border);border-radius:15px}
+.controls button{color:#b8cae7;letter-spacing:-.02em;font-size:14px;font-weight:800;padding:12px 4px;border-radius:10px}
+.controls button:hover{color:white;background:#142544}
+.controls [aria-pressed=true]{color:#081631;background:#e9f4ff}
+.details{min-width:0}
+h2{font-size:clamp(25px,2.25vw,36px);line-height:1.3;margin:24px 0 10px;letter-spacing:-.045em}
+p{margin:0}
+.copy{color:#c9d7ed;line-height:1.68;font-size:16px}
+.download,.file{margin-top:25px;display:flex;align-items:center;justify-content:space-between;background:var(--hi);color:#0a1830;padding:17px clamp(15px,1.5vw,23px);width:100%;font-size:20px;font-weight:860;letter-spacing:-.04em;border-radius:14px;line-height:1.4;box-shadow:0 8px 25px #b0ed0021}
+.download:hover,.file:hover{background:#ddff80}
+.download span,.file span{display:flex;gap:9px;align-items:center}
+.download b,.file b{font-size:15px;font-weight:760;letter-spacing:0}
+.small,#state{color:var(--sub);font-size:14px;line-height:1.55;margin-top:11px}
+#state{color:#e6ff9a}
+#state:empty{display:none}
+#state.error{color:#ffc594}
+.progress{margin-top:23px}
+.progress div{display:flex;justify-content:space-between;align-items:center;gap:16px;font-variant-numeric:tabular-nums}
+#cancel{text-decoration:underline;font-size:14px;color:#d4e5ff}
+progress{accent-color:var(--hi);width:100%;height:13px;display:block;margin-top:10px}
+.links{gap:20px;flex-wrap:wrap;padding-top:21px;margin-top:24px;border-top:1px solid var(--border);font-size:15px;font-weight:750;color:#8ff6ff}
+details{margin-top:17px;font-size:13px;color:var(--sub)}
+summary{cursor:pointer;width:fit-content}
+code{display:block;white-space:normal;word-break:break-all;color:#e4ecff;font-size:12px;margin-top:8px}
+footer{gap:12px;justify-content:space-between;font-size:13px;color:#a3b7d3;margin-top:clamp(24px,6vh,69px);border-top:1px solid var(--border);padding-top:20px;flex-wrap:wrap}
+.help{gap:15px;flex-wrap:wrap}
+@media(max-width:860px){
+ .wrap{max-width:650px;padding-top:16px}
+ header{padding-bottom:14px}.brand img{width:37px;border-radius:9px}
+ .sub{margin:22px 0 17px}.hint{font-size:14px;padding-right:12px;border-right-width:4px}
+ main{display:flex;flex-direction:column;gap:14px}
+ .controls{order:-1}.controls,.details{width:100%}
+ .screen{border-radius:15px}
+ .vertical{aspect-ratio:auto;height:clamp(270px,40svh,512px)}
+ .stats{margin-top:10px;font-size:13px}
+ h2{margin:3px 0 7px}.copy{font-size:15px}
+ .download,.file{margin-top:15px;font-size:18px;padding:15px 17px}
+ .links{margin-top:15px;padding-top:14px;gap:10px 17px;font-size:14px}
+}
+@media(max-width:460px){
+ .brand{font-size:14px;gap:8px}.brand img{width:32px}.back{font-size:13px}
+ h1{font-size:28px}.hint{font-size:12px;padding-right:9px}
+ .controls button{font-size:13px;padding-block:10px}.stats{gap:7px;font-size:12px}.stats span+span::before{margin-right:7px}
+ .sub{margin:16px 0 13px}.controls{padding:4px}
+ .wrap{width:calc(100% - 34px)}
+ .copy{line-height:1.5}
+ .vertical{height:clamp(246px,38svh,406px)}
+}
+@media(max-width:354px){.brand img{display:none}.brand{font-size:13px}.hint{font-size:11px}h1{font-size:25px}.stats{font-size:11px}}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+ <a class="brand" href="https://play.google.com/store/apps/details?id=studio.risingstar.tennis"><img src="../promo/court-icon.png" alt="">라이징 테니스 : 선수키우기 pvp</a>
+ <a class="back" href="../?v=25r">영상 모음 ↗</a>
+</header>
+<div class="sub"><h1>광고 영상 원본</h1><span class="hint" lang="en">1080p &nbsp; 60 FPS</span></div>
+<main>
+ <div class="preview">
+  <div class="screen" id="screen"></div>
+  <p class="stats"><span id="dimension"></span><span id="seconds"></span><span>MP4</span><span>한국어 음성</span></p>
+ </div>
+ <div class="controls" role="group" aria-label="영상 선택">
+  <button data-key="pvp">가로 광고</button>
+  <button data-key="shorts">세로 쇼츠</button>
+  <button data-key="play">Google Play</button>
+ </div>
+ <section class="details" aria-labelledby="name">
+  <h2 id="name"></h2><p id="desc" class="copy"></p>
+  <button class="download" id="get">
+   <span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-5"/></svg><span id="action">원본 저장</span></span>
+   <b id="weight"></b>
+  </button>
+  <div id="progress" class="progress" hidden><div><strong id="amount"></strong><button id="cancel">취소</button></div><progress id="meter" value="0" max="1" aria-label="원본 다운로드"></progress></div>
+  <a id="save" class="file" hidden download><span>원본 다시 저장</span><b>MP4 ↓</b></a>
+  <p id="state" role="status"></p>
+  <p class="small">미리보기 720p · 원본 1080p 60fps</p>
+  <div class="links"><a id="small" download>720p 저장</a><a href="../RisingTennis-Captions-25.zip" download>자막 3개 언어 ↓</a><a id="watch" href="https://www.youtube.com/watch?v=ckBwrznxlN8">YouTube ↗</a></div>
+  <details><summary>파일명과 SHA-256 확인</summary><code id="info"></code><code id="checksum"></code></details>
+ </section>
+</main>
+<footer>
+ <span>전체이용가 · 확률형 아이템 포함</span>
+ <div class="help"><a href="../../#odds">아이템 확률</a><a href="../../">게임 지원</a><a href="https://rising-star-tennis.kmlist.chatgpt.site/">홈페이지 ↗</a></div>
+</footer>
+<noscript>자바스크립트를 켜면 영상별 원본을 받을 수 있습니다.</noscript>
+</div>
+<script>
+'use strict';
+const originPath="https://raw.githubusercontent.com/kmlist39-sys/rising-star-tennis/c423c346c2893a75e8c36dcf867c2a0184576629/masters/";
+const files={"PvP-30s":{"name":"RisingTennis-PvP-30s.mp4","size":137944805,"sha":"6ac60f484ff830a25d8f8b507b061c7c6a64320eaecbcba3439d54fb275c057d","parts":[["wide-header.bin",49342,"7c41bef9d678301b6e6399df06cc37c3b53b018cebf8343129a85cd9b17bd0db"],["match-01.bin",13500000,"4640ce09420c33d0da64d213ce8e437d8938fa7099409a6c2b76101faa6abe23"],["match-02.bin",13500000,"044e4f791b083811bf821a8c7f678c30637d93fdf1e06eb257462e517cbd127d"],["match-03.bin",13500000,"46747cd2b9408a0c67d03e26005a4c1052ef8ebe991ab352586d3f145289bde2"],["match-04.bin",13500000,"617f5535b0eb01bda9c1d90ddf70e791e5e9f9abf3bb87f8224ccee6282a9b8e"],["match-05.bin",13500000,"9a11e5f3f6fcf827a1a2e124385feb43d917a66646da69806f153d9b40e9e0f8"],["match-06.bin",13500000,"915752b00b0bad8f25a2102ca0169eaae54fc64f19dac9cbd9272e76dd26206e"],["match-07.bin",13500000,"0f85382354684a4f923ae9ceb60859b8425f449dcab74e993210b85f3d7f63ca"],["match-08.bin",13500000,"45f8fd0e00896163201cb15d713b0cbc0638d597a3c2d74c78fb038aa3f9d0b9"],["match-09.bin",13500000,"d936a8b8c1b523a4fea67ba1f806bb310422ea63d5445a02ae88edff18927cef"],["match-10.bin",6950560,"add9f1188a89c439c973cbd93c291ede4a60aa446402c32f252686acafcc8162"],["wide-end-01.bin",9444903,"b05292ed8966560f9b1203ff4894a6d4aebc76b7bbae527f1c4385f914f1cbae"]]},"Play-30s":{"name":"RisingTennis-Play-30s.mp4","size":137998463,"sha":"d20e1df3790dbcd817d7b4e110d68378d2c761634bc2d877a6e77574547b019b","parts":[["store-header.bin",49342,"74b858f28ab779fc1b13f7499c8031465e30b2f3c30da626e8149521496c1e63"],["match-01.bin",13500000,"4640ce09420c33d0da64d213ce8e437d8938fa7099409a6c2b76101faa6abe23"],["match-02.bin",13500000,"044e4f791b083811bf821a8c7f678c30637d93fdf1e06eb257462e517cbd127d"],["match-03.bin",13500000,"46747cd2b9408a0c67d03e26005a4c1052ef8ebe991ab352586d3f145289bde2"],["match-04.bin",13500000,"617f5535b0eb01bda9c1d90ddf70e791e5e9f9abf3bb87f8224ccee6282a9b8e"],["match-05.bin",13500000,"9a11e5f3f6fcf827a1a2e124385feb43d917a66646da69806f153d9b40e9e0f8"],["match-06.bin",13500000,"915752b00b0bad8f25a2102ca0169eaae54fc64f19dac9cbd9272e76dd26206e"],["match-07.bin",13500000,"0f85382354684a4f923ae9ceb60859b8425f449dcab74e993210b85f3d7f63ca"],["match-08.bin",13500000,"45f8fd0e00896163201cb15d713b0cbc0638d597a3c2d74c78fb038aa3f9d0b9"],["match-09.bin",13500000,"d936a8b8c1b523a4fea67ba1f806bb310422ea63d5445a02ae88edff18927cef"],["match-10.bin",6950560,"add9f1188a89c439c973cbd93c291ede4a60aa446402c32f252686acafcc8162"],["store-end-01.bin",9498561,"f54e031f7202ad5d3fa919f12c1166997c3012be1eb8c2135e4c5ba611142339"]]},"Shorts-20s":{"name":"RisingTennis-Shorts-20s.mp4","size":95731006,"sha":"81e27b581088d60edc97900d3acb705924577f85f8f0d5152b594dffec6a56dc","parts":[["vertical-01.bin",13500000,"c8561c7809cd2ff854679e80122d795fa77bf529e1194aa9275a05ac4922e298"],["vertical-02.bin",13500000,"ca1aa8860e4d3b85e8b5f253bf189552ef63a950e6263b4e2a0614f5b4d109b0"],["vertical-03.bin",13500000,"300d2d7719cddac5394d115b3b658094a3dc368bba59d78b8a47a168c6c0c908"],["vertical-04.bin",13500000,"e3949d270feb3e80913b98261fbca714be1a7f559cddb7755e753f504130aa90"],["vertical-05.bin",13500000,"4796ccb07e00a80653e6c9f49610c04d59a84a51d209161fe203048b1777b522"],["vertical-06.bin",13500000,"e573452a5ea09746cdaa8d46701d7c5ece6b1075cda7bdbf69ed31df2edbb052"],["vertical-07.bin",13500000,"f1f0a0b1dad2d61fccb5a945547ad3f9210ce006e4d1b2786986c7e52b32b6e9"],["vertical-08.bin",1231006,"43e70e436f214ddfa1137c217f165890bc35c196e07f9657d0631e276d511ca4"]]}};
+const modes={
+ pvp:['PvP-30s','13구 끝에 갈린 한 점','다이빙으로 살린 공이 다시 네트를 넘습니다. 직접 키운 선수로 맞붙는 1대1 대전의 마지막 발리를 보세요.','PvP-30s-opening'],
+ shorts:['Shorts-20s','한 화면에 담은 두 시점','선수의 스텝과 스윙을 위에서, 코트 전체와 공의 궤적을 아래에서 동시에 볼 수 있어요.','Shorts-20s-opening'],
+ play:['Play-30s','스토어 미리보기','도깨비 슛을 받아낸 뒤 네트로 파고드는 장면을 담았습니다. 게임 로고로 끝나는 Google Play용 영상입니다.','Play-30s-title']
+};
+const $=id=>document.getElementById(id), choices=[...document.querySelectorAll('[data-key]')];
+let choice,current,downloadURL='',blocks=[],task=null;
+const mb=n=>(n/1000000).toFixed(1)+' MB';
+function release(){
+ if(downloadURL){URL.revokeObjectURL(downloadURL);downloadURL=''}
+ $('save').removeAttribute('href');blocks=[]
+}
+function setStatus(text='',bad=false){
+ $('state').textContent=text;
+ $('state').classList.toggle('error',bad)
+}
+function choose(key){
+ if(task||choice===key||!Object.hasOwn(modes,key))return;
+ choice=key;release();setStatus();
+ const [id,title,description,still]=modes[key];
+ current=files[id];
+ $('name').textContent=title;$('desc').textContent=description;
+ $('info').textContent=current.name;$('checksum').textContent=current.sha;
+ $('get').hidden=false;$('save').hidden=true;$('weight').textContent=mb(current.size);
+ $('action').textContent='원본 저장';$('watch').hidden=key!=='play';
+ $('dimension').textContent=key==='shorts'?'1080 × 1920':'1920 × 1080';
+ $('seconds').textContent=key==='shorts'?'20초':'30초';
+ for(const b of choices)b.setAttribute('aria-pressed',String(b.dataset.key===key));
+ const old=$('screen').querySelector('video');
+ if(old){old.pause();old.removeAttribute('src');old.load()}
+ $('screen').classList.toggle('vertical',key==='shorts');
+ const v=document.createElement('video');
+ v.playsInline=true;v.controls=true;v.preload='none';v.setAttribute('aria-label',title+' 미리보기');
+ v.poster='../promo/RisingTennis-'+still+'.jpg';v.src='../'+current.name+'?v=25r';
+ $('small').href=v.src;$('small').download=current.name.replace('.mp4','-720p.mp4');
+ for(const [lang,label] of [['ko','한국어'],['en','English'],['ja','日本語']]){
+  const tr=document.createElement('track');tr.kind=lang==='ko'?'captions':'subtitles';
+  tr.srclang=lang;tr.label=label;tr.src='captions/RisingTennis-'+id+'.'+lang+'.vtt';v.append(tr)
+ }
+ $('screen').replaceChildren(v);
+ if(location.hash!=='#'+key)history.replaceState(null,'','#'+key)
+}
+function showProgress(size){
+ $('amount').textContent='원본 받는 중 '+Math.floor(size/current.size*100)+'% · '+mb(size);
+ $('meter').value=size/current.size
+}
+async function readPiece(part,signal){
+ const [filename,size,expected]=part;
+ const response=await fetch(originPath+filename,{credentials:'omit',signal,referrerPolicy:'no-referrer'});
+ if(!response.ok)throw Error('http');
+ const bytes=await response.arrayBuffer();
+ if(bytes.byteLength!==size)throw Error('size');
+ const sum=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('');
+ if(sum!==expected)throw Error('checksum');
+ return new Blob([bytes])
+}
+async function begin(){
+ if(task)return;
+ if(!window.isSecureContext||!globalThis.crypto?.subtle){setStatus('원본을 확인할 수 없습니다. 최신 Chrome에서 이 페이지를 열어 주세요.',true);return}
+ document.querySelector('video').pause();
+ const abort=new AbortController(),signal=abort.signal;
+ task=abort;
+ $('get').hidden=true;$('progress').hidden=false;choices.forEach(b=>b.disabled=true);
+ let size=blocks.reduce((sum,b)=>sum+b.size,0);
+ showProgress(size);setStatus('원본을 내려받으며 각 파일의 무결성을 확인하고 있습니다.');
+ try{
+  for(let i=blocks.length;i<current.parts.length;i++){
+   let block;
+   for(let trial=0;trial<3;trial++){
+    if(signal.aborted)throw Error('cancelled');
+    const wait=new AbortController();
+    const stop=()=>wait.abort();
+    signal.addEventListener('abort',stop,{once:true});
+    const timeout=setTimeout(stop,55000);
+    try{block=await readPiece(current.parts[i],wait.signal);break}
+    catch(e){
+     if(signal.aborted||trial===2)throw e;
+     setStatus('연결을 다시 확인하는 중입니다. 확인한 부분은 이어받습니다.');
+     await new Promise(done=>setTimeout(done,850*(trial+1)))
+    }finally{clearTimeout(timeout);signal.removeEventListener('abort',stop)}
+   }
+   if(signal.aborted)throw Error('cancelled');
+   blocks.push(block);size+=block.size;showProgress(size)
+  }
+  if(size!==current.size)throw Error('length');
+  const video=new Blob(blocks,{type:'video/mp4'});blocks=[];
+  downloadURL=URL.createObjectURL(video);
+  $('save').href=downloadURL;$('save').download=current.name;$('save').hidden=false;
+  setStatus('원본 확인 완료. 파일이 저장되지 않으면 위 버튼을 눌러 주세요.');
+  $('save').click()
+ }catch(e){
+  $('get').hidden=false;
+  $('action').textContent=blocks.length?'이어서 받기':'다시 받기';
+  setStatus(signal.aborted?'다운로드를 멈췄습니다.':'파일을 받지 못했습니다. 연결을 확인한 뒤 다시 시도하세요.',!signal.aborted)
+ }finally{
+  task=null;$('progress').hidden=true;choices.forEach(b=>b.disabled=false);
+  const dest=location.hash.slice(1);if(dest!==choice&&Object.hasOwn(modes,dest))choose(dest)
+ }
+}
+$('get').addEventListener('click',begin);
+$('cancel').addEventListener('click',()=>task?.abort());
+choices.forEach(b=>b.addEventListener('click',()=>choose(b.dataset.key)));
+window.addEventListener('hashchange',()=>choose(location.hash.slice(1)));
+window.addEventListener('pagehide',e=>{if(!e.persisted){task?.abort();release()}});
+choose(Object.hasOwn(modes,location.hash.slice(1))?location.hash.slice(1):'pvp')
+</script>
+</body>
+</html>
