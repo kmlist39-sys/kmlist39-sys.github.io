@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#07142b">
 <title>스토리 하며 매치 대기 · 라이징 테니스</title>
-<meta name="description" content="스토리와 커리어 경기 중에도 온라인 상대를 찾고, 대전이 끝나면 멈춘 경기로 돌아가는 23초 시연입니다.">
-<meta property="og:title" content="라이징 테니스 · 스토리 하며 매치 대기">
-<meta property="og:description" content="매치 대기부터 스토리 경기 복귀까지 23초로 확인하세요.">
+<meta name="description" content="라이징 테니스 1.0.6의 첫 튜토리얼, 가이드 중 매치 대기 보류, 스토리 경기 복귀를 세 편의 게임 영상으로 확인하세요.">
+<meta property="og:title" content="라이징 테니스 · 첫 가이드와 매치 대기">
+<meta property="og:description" content="처음 대기창이 뜨는 시점부터 온라인 대전 후 스토리 복귀까지 게임 화면으로 확인하세요.">
 <meta property="og:image" content="https://kmlist39-sys.github.io/rising-star-tennis/watch/queue/cover.jpg">
 <link rel="icon" href="../../icon.png">
 <style>
@@ -22,6 +22,7 @@ header img{width:40px;height:40px;border-radius:10px;margin-right:13px}
 header strong{font:italic 900 20px/1 "Arial Black",Arial,sans-serif;letter-spacing:-.8px}
 .pill,.save{background:#132944;border:1px solid #344f76;color:#ecf6ff;border-radius:10px;padding:10px 15px;font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:8px}
 .pill{color:#071332;background:var(--mint);border-color:transparent}
+.save,.pill{flex-shrink:0;white-space:nowrap}
 .title{margin:clamp(22px,5vh,52px) 0 20px;align-items:flex-end}
 .label{color:var(--mint);font-weight:900;letter-spacing:2px;font-size:12px;gap:8px}
 .label:before{content:"";width:20px;height:4px;background:var(--mint);transform:skew(-25deg)}
@@ -45,9 +46,14 @@ footer{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);color:v
 .legal{display:flex;align-items:center;gap:10px}
 .legal img{width:25px;height:29px;object-fit:contain}
 .legal a{text-decoration:underline;text-underline-offset:4px}
-.swap{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:16px 0 0;color:#e1eefe;background:#122748;border:1px solid #335171;border-radius:12px;padding:15px 18px;font-size:15px;font-weight:700;letter-spacing:-.02em}
-.swap em{font-style:normal;font-weight:800;color:var(--mint);white-space:nowrap;font-size:14px}
-@media(max-width:550px){.swap{font-size:13px;padding:12px;gap:8px}.swap em{font-size:12px}}
+.films{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0 0}
+.films a{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:center;gap:14px;padding:10px;border:1px solid #335171;background:#102646;border-radius:12px;color:#e1eefe;font-size:16px;font-weight:750;line-height:1.35;letter-spacing:-.02em}
+.films img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:5px}
+.films small{display:block;font-weight:700;font-size:12px;color:var(--dim);margin-top:3px}
+.films [aria-current=page]{border-color:#54f6dd;background:#0e3343;color:var(--mint)}
+.films [aria-current=page] small::after{content:" · 선택됨";color:var(--mint)}
+@media(max-width:940px){.films a{grid-template-columns:70px 1fr;gap:10px;font-size:14px}}
+@media(max-width:665px){.films{gap:6px;margin-top:14px}.films a{display:block;font-size:clamp(12px,3.55vw,15px);padding:6px 6px 8px;border-radius:9px;letter-spacing:-.04em}.films img{display:block;margin:0 0 6px}.films small{font-size:11px}}
 @media(max-width:860px){
 .stage{grid-template-columns:1fr;gap:15px}
 aside{grid-template-columns:1fr 1fr;gap:7px}
@@ -80,26 +86,49 @@ p{font-size:14px;margin-top:5px}.caption small{font-size:11px}footer{margin-top:
 <button data-start="21.45" data-text="15대0으로 앞선 서아의 코트로 상대의 리턴이 날아옵니다."><span>00:21</span>랠리 재개</button>
 </aside>
 </div>
-<a class="swap" href="?demo=guide"><span>첫 튜토리얼에서는 언제 대기창이 뜰까요?</span><em>8초 영상 보기 →</em></a>
+<nav class="films" aria-label="시연 영상 선택">
+<a href="?demo=guide" data-clip="guide"><img src="lesson.jpg" alt=""><span>첫 튜토리얼<small>8초</small></span></a>
+<a href="?demo=duo" data-clip="duo"><img src="peer.jpg" alt=""><span>두 화면 비교<small>17초</small></span></a>
+<a href="./" data-clip="queue" aria-current="page"><img src="cover.jpg" alt=""><span>스토리 대기<small>23초</small></span></a>
+</nav>
 <footer><div id="note">테스트 선수로 촬영 · 온라인 경기 생략 · 무음</div><div class="legal"><img src="../promo/all.jpg" alt="전체이용가">확률형 아이템 포함 <a href="../../#odds">구성 및 확률표</a></div></footer>
 </main>
 <script>
-const v=document.getElementById('film'),guide=new URLSearchParams(location.search).get('demo')==='guide';
+const v=document.getElementById('film'),demo=new URLSearchParams(location.search).get('demo'),guide=demo==='guide',duo=demo==='duo';
+for(const link of document.querySelectorAll('[data-clip]')){
+ if(link.dataset.clip===(guide||duo?demo:'queue'))link.setAttribute('aria-current','page');
+ else link.removeAttribute('aria-current');
+}
 if(guide){
  document.title='첫 가이드와 대기 안내 · 라이징 테니스';
  document.querySelector('h1').textContent='첫 가이드와 대기 안내';
  document.querySelector('.label').textContent='FIRST GUIDE　/　1.0.6';
  document.getElementById('note').textContent='가이드 건너뛰기와 메뉴 복귀 시연 · 무음';
- const save=document.querySelector('.save'),other=document.querySelector('.swap');
+ const save=document.querySelector('.save');
  save.href='guide.mp4';save.download='RisingTennis-Guide.mp4';
- other.href='./';other.firstElementChild.textContent='스토리를 하면서 상대를 찾는 모습도 보세요.';other.lastElementChild.textContent='23초 영상 보기 →';
  v.poster='lesson.jpg';v.src='guide.mp4';v.setAttribute('aria-label','첫 코치 대화와 서브 안내를 거쳐 홈에서 매치 대기를 묻는 과정');
  document.querySelector('aside').innerHTML=`<h2>장면 바로 보기</h2>
  <button data-start="0" data-text="처음 강다은 코치를 만났을 때는 매치 대기를 묻지 않습니다."><span>00:00</span>첫 코치 대화</button>
  <button data-start="2.15" data-text="첫 경기 전에는 경기 시작 버튼을 따라가면 됩니다."><span>00:02</span>첫 경기 준비</button>
  <button data-start="3.85" data-text="서브와 리턴을 배우는 동안 대기창이 뜨지 않습니다. 대기 표시도 보이지 않습니다."><span>00:03</span>토스 연습</button>
  <button data-start="6.64" data-text="가이드를 끝내거나 건너뛴 뒤 메뉴로 돌아왔을 때 묻습니다. 매치 대기 시작을 눌러야 상대를 찾습니다."><span>00:06</span>메뉴로 복귀</button>`;
+}else if(duo){
+ document.title='가이드 중 매칭 보류 · 라이징 테니스';
+ document.querySelector('h1').textContent='가이드 중 매칭 보류';
+ document.querySelector('.label').textContent='TWO PLAYERS　/　1.0.6';
+ document.getElementById('note').textContent='한 PC의 로컬 서버에 게임 두 개를 연결해 동시에 녹화했습니다. 테스트 선수 두 명으로 진행한 무음 영상입니다.';
+ const save=document.querySelector('.save');
+ save.href='duo.mp4';save.download='RisingTennis-GuideMatch-1080p.mp4';
+ v.poster='peer.jpg';v.src='duo.mp4';v.setAttribute('aria-label','대기 중이던 서아가 가이드를 마친 뒤 하린과 매칭되는 두 게임 화면');
+ document.querySelector('aside').innerHTML=`<h2>장면 바로 보기</h2>
+ <button data-start="0" data-text="서아가 먼저 매치 대기를 선택한 상태입니다. 처음 게임을 시작한 선수는 튜토리얼을 마치거나 건너뛴 뒤 메뉴에서 대기 여부를 선택합니다."><span>00:00</span>서아의 대기 표시</button>
+ <button data-start="2.00" data-text="서아가 연습에서 가이드를 다시 열면 검색이 멈춥니다. 오른쪽 하린의 화면에서만 대기 시간이 올라갑니다."><span>00:02</span>가이드 다시 열기</button>
+ <button data-start="5.20" data-text="하린은 상대를 계속 찾고 있지만, 서브를 배우는 서아와는 연결되지 않습니다."><span>00:05</span>서브 연습</button>
+ <button data-start="8.70" data-text="서아가 발자국으로 이동하고 샷 버튼을 길게 눌렀다가 뗄 때까지 매칭을 보류합니다."><span>00:08</span>리턴 연습</button>
+ <button data-start="11.43" data-text="마지막 리턴을 마치면 서아가 선택해 둔 대기가 다시 시작됩니다. 이때 두 선수가 연결됩니다."><span>00:11</span>대기 재개</button>
+ <button data-start="13.20" data-text="두 화면에 서로의 닉네임과 능력치, 전적이 표시된 뒤 코트로 이동합니다. 실제 대기 시간은 접속 상황에 따라 달라집니다."><span>00:13</span>매칭 완료</button>`;
 }
+v.querySelector('a').href=v.getAttribute('src');
 const buttons=Array.from(document.querySelectorAll('button[data-start]')),current=document.getElementById('current'),detail=document.getElementById('detail'),clock=document.getElementById('clock');
 const fmt=t=>'00:'+String(Math.floor(t)).padStart(2,'0');
 let selected=-1;
@@ -112,7 +141,7 @@ function sync(){
   current.textContent=buttons[n].lastChild.textContent;
   detail.textContent=buttons[n].dataset.text;
  }
- clock.textContent=fmt(t)+(guide?' / 00:08':' / 00:23');
+ clock.textContent=fmt(t)+(guide?' / 00:08':duo?' / 00:17':' / 00:23');
 }
 for(const b of buttons)b.addEventListener('click',()=>{v.currentTime=Number(b.dataset.start);v.play().catch(()=>{});sync()});
 for(const event of ['timeupdate','loadedmetadata','seeked','ended'])v.addEventListener(event,sync);
